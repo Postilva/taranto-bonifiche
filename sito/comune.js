@@ -96,7 +96,7 @@ const ZONES = {
   statte:  {ll:[40.553,17.205], r:.004, label:"Statte (luogo citato nel nome o nelle fonti)"},
   gravina: {ll:[40.5454,17.1951], r:0, label:`Gravina di Leucaspide, tra lo stabilimento e Statte (${MAPPA22}; l'area è una striscia lunga circa 3 km lungo la gravina, il punto ne indica la parte centrale)`},
   duemari: {ll:[40.5294,17.2092], r:0, label:`Ex cava Due Mari, a est della cava Mater Gratiae (${MAPPA22})`},
-  nuovevasche:{ll:[40.52807,17.20317], r:0, label:"Centro delle tre vasche (V1, V2, V3) riconosciute da noi sulle ortofoto 2006 e 2012 del Ministero dell'Ambiente (Geoportale nazionale), nella zona della cava Mater Gratiae: il recinto misura circa 3,5 ettari come la discarica descritta da Ilva. Punto messo da noi, non da un documento; errore stimato sotto i 30 m"},
+  nuovevasche:{ll:[40.528125,17.203217], r:0, label:"Baricentro delle tre vasche (V1, V2, V3) indicato da ISPRA nel rapporto di sopralluogo del 2018 (40°31'41,25\" N, 17°12'11,58\" E), Comune di Statte. Coincide, a meno di 10 m, con il punto che avevamo ricavato noi dalle ortofoto 2006 e 2012 del Ministero dell'Ambiente"},
   d1:      {ll:[40.5044,17.1963], r:0, label:`Appena fuori dalla fabbrica, sul lato sud-ovest, accanto a Land D2 (${MAPPA22})`},
   tamburi: {ll:[40.4905,17.2285], r:.003, label:"Quartiere Tamburi"},
   // punti presi da OpenStreetMap (non da documenti ufficiali): restano "posizione indicativa"
