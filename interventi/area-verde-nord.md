@@ -1,12 +1,12 @@
 # A9 – Area a verde Nord (Statte, accanto alla Gravina di Leucaspide)
-*Stato scheda: approvata — aggiornata al 25 ottobre 2026*
+*Stato scheda: approvata — aggiornata al 1 dicembre 2026*
 
 ## A che punto è
 ### Finora
-Il terreno e l'acqua sotterranea sono stati analizzati tra il 2021 e il 2022, con ARPA, che ha validato i risultati nel febbraio 2023 [4][7]. Nel luglio 2023 Ilva ha mandato l'analisi di rischio [5].
+Già nel 2006 un'indagine sulla vicina Gravina di Leucaspide aveva trovato cromo esavalente oltre i limiti in 3 dei 4 pozzi dentro l'area [23][4]. Il terreno e l'acqua sotterranea sono stati analizzati di nuovo tra il 2021 e il 2022, con ARPA, che ha validato i risultati nel febbraio 2023 [4][7]. Nel luglio 2023 Ilva ha mandato l'analisi di rischio [5].
 
 ### Cosa manca
-ARPA e ISPRA hanno chiesto di rifare l'analisi di rischio: con ipotesi più prudenti «emergono rischi... talvolta superiori ai limiti tollerabili» [7][8]. Il 16 febbraio 2024 il Ministero ha archiviato la pratica [12]. Non c'è nessuna messa in sicurezza e nessuna bonifica.
+ARPA e ISPRA hanno chiesto di rifare l'analisi di rischio: con ipotesi più prudenti «emergono rischi... talvolta superiori ai limiti tollerabili» [7][8]. Il 16 febbraio 2024 il Ministero ha archiviato la pratica [12]. Il Comune di Statte non ha mai indicato al Ministero l'uso urbanistico dell'area, come chiedeva il decreto del 2021 [3][22]. Non c'è nessuna messa in sicurezza e nessuna bonifica.
 
 ### Adesso
 Ilva dice che sta completando nuovi pozzi; poi controllerà l'acqua ogni tre mesi per almeno due anni, e solo dopo farà una nuova analisi di rischio [1][17]. Con questi tempi non arriverà prima della fine del 2027 (stima nostra). Nell'archivio del Ministero non c'è niente su quest'area dopo il febbraio 2024 (verificato il 2 ottobre 2026).
@@ -15,7 +15,7 @@ Ilva dice che sta completando nuovi pozzi; poi controllerà l'acqua ogni tre mes
 Un grande terreno incolto di circa 26,7 ettari nel Comune di Statte, tra la Gravina di Leucaspide e il paese, a meno di 1 km dal centro e a circa 100 metri dalle prime case, dentro un'area naturale protetta [4][6].
 
 ## Perché è inquinata
-Le analisi del 2021–2022 hanno trovato berillio quasi ovunque e, in alcuni punti, arsenico, zinco, cadmio, idrocarburi e solventi oltre i limiti per le aree verdi; per l'analisi di rischio di Ilva due zone sono contaminate [4][1].
+Le analisi del 2021–2022 hanno trovato berillio quasi ovunque e, in alcuni punti, arsenico, zinco, cadmio, idrocarburi e solventi oltre i limiti per le aree verdi; per l'analisi di rischio di Ilva due zone sono contaminate [4][1]. Nel 2006, nell'acqua sotterranea sotto l'area, c'era cromo esavalente oltre i limiti [23].
 
 ## Chi se ne occupa
 - **Ilva in amministrazione straordinaria**: deve fare analisi, analisi di rischio ed eventuale bonifica; l'analisi di rischio è firmata dalla società Engea Consulting [4].
@@ -23,12 +23,14 @@ Le analisi del 2021–2022 hanno trovato berillio quasi ovunque e, in alcuni pun
 - **ARPA Puglia** e **ISPRA**: controllano le analisi e danno i pareri sull'ambiente [7][8][11].
 - **INAIL**: parere sulla salute dei lavoratori [6]. Nell'archivio non ci sono pareri di ISS né dell'ASL su quest'area.
 - **Provincia di Taranto** (che gestisce il Parco naturale regionale "Terra delle Gravine") e **Unione dei Comuni**: hanno dato i permessi per fare le indagini dentro l'area protetta [4].
-- **Comuni di Taranto e Statte**: il decreto del 2021 chiedeva loro di indicare l'uso urbanistico dell'area [3]. Per quest'area non abbiamo trovato la risposta. Non verificato.
+- **Comuni di Taranto e Statte**: il decreto del 2021 chiedeva loro di indicare l'uso urbanistico dell'area [3]. Il Comune di Statte ci ha scritto che nei suoi atti **non c'è nessuna nota** con cui abbia indicato al Ministero l'uso dell'area [22]; per l'uso urbanistico rimanda al suo piano urbanistico (PUG), consultabile online [21]. Per il Comune di Taranto non abbiamo trovato la risposta. Non verificato.
+- **Comune di Statte**: ha nei suoi atti il rapporto dell'indagine del 2005–2006 sulla Gravina di Leucaspide, con le analisi dei 4 pozzi che si trovano nell'area, e ce lo ha mandato nel novembre 2026 [22][23].
 
 ## Cosa è stato fatto
 **Analizzato, non bonificato né messo in sicurezza: ARPA e ISPRA hanno chiesto di rifare l'analisi di rischio di Ilva, e nel 2024 il Ministero ha archiviato la pratica.** [7][8][12]
 
-- **Prime analisi nel 2005**: 71 sondaggi, nessun superamento dei limiti per le aree verdi; nessun pozzo per l'acqua [4]. Nell'area ci sono 4 pozzi di controllo fatti nel 2006 dal Comune di Statte per le indagini sulla Gravina di Leucaspide [4]. Analisi precedenti dell'acqua sotterranea avevano trovato **cromo esavalente** oltre i limiti [3].
+- **Prime analisi nel 2005**: 71 sondaggi, nessun superamento dei limiti per le aree verdi; nessun pozzo per l'acqua [4]. Analisi precedenti dell'acqua sotterranea avevano trovato **cromo esavalente** oltre i limiti [3].
+- **Indagine sulla Gravina di Leucaspide, dicembre 2005–novembre 2006**: il rapporto è di gennaio 2007, fatto per Sviluppo Italia Aree Produttive dalle ditte Theolab ed Ecosud, sul piano del Politecnico di Bari e di ARPA [23]. Ha riguardato il fondo e le sponde della gravina tra il depuratore di Statte e la prima briglia, con 106 sondaggi meccanici profondi 20 m, 103 sondaggi a mano, 27 campioni di top soil e 19 pozzi per l'acqua [23]. Una parte dei punti cade dentro l'area a verde Nord: vedi sotto, domanda 2 [23][24][4]. Tra questi ci sono i 4 pozzi (Pz4, Pz18, Pz35 e Pz43) che Ilva nel 2023 attribuiva al Comune di Statte, scrivendo che i loro dati "non sono disponibili" [4]. Il Comune li aveva: ce li ha mandati il 30 novembre 2026, quando gli abbiamo chiesto la nota sull'uso dell'area [22].
 - **Piano delle analisi** (piano di caratterizzazione): approvato con il **decreto n. 17 del 27 gennaio 2021**, con 14 prescrizioni: tenere conto dei vincoli (sito Natura 2000 "Area delle Gravine", Parco "Terra delle Gravine"), almeno 3 pozzi per l'acqua, campioni anche dove c'erano rifiuti abbandonati, e consegnare i risultati **entro sei mesi** [3]. Sono arrivati **dopo due anni e mezzo**, a luglio 2023 [5].
 - **Rifiuti abbandonati**: nel 2022 Ilva scriveva di aver concluso la rimozione dei cumuli [2]. Oggi scrive che l'area "è soggetta ad abbandono di rifiuti", che vengono "regolarmente rimossi" [1]. Quantità e tipo: non verificato.
 - **Analisi sul posto**, giugno 2021–settembre 2022, con ARPA: 25 sondaggi poco profondi (la roccia è a circa 30 cm), 25 campioni di terreno, 25 di top soil (4 dove erano stati tolti i rifiuti), 2 nuovi pozzi profondi 117 e 125 m, acqua campionata da 4 pozzi [4]. L'acqua è stata campionata dal 20 al 23 settembre 2022 insieme ai tecnici di ARPA [14]. ARPA ha validato i risultati il 10 febbraio 2023 [4].
@@ -57,6 +59,11 @@ Valori confrontati con i limiti per le aree verdi e residenziali, in mg/kg [4][7
 - Nella parte sud, verso le case, **solventi clorurati**: clorometano, diclorometano e 1,2-dibromoetano, poco sopra i limiti [4][7].
 - **Acqua sotterranea** (falda profonda, a oltre 100 m): in regola, tranne **ferro e manganese** oltre i limiti, confermati da ARPA; secondo Ilva non sono legati all'inquinamento del terreno [4][7].
 - **Conclusione dell'analisi di Ilva**: terreno **contaminato** solo in due zone: attorno al sondaggio S4 per l'**arsenico** (rischio per chi tocca o ingerisce il terreno) e attorno al sondaggio S17 per l'**1,2-dibromoetano** (rischio che arrivi all'acqua) [4]. Ilva proponeva un progetto di bonifica per l'arsenico e il controllo dell'acqua [4]. ARPA e ISPRA ritengono che, con ipotesi più prudenti, i rischi sarebbero di più, "sia in termini di sorgenti che di analiti" [7][8].
+- **Prima, nel 2006** (indagine sulla Gravina di Leucaspide), con i limiti per le aree verdi e residenziali del D.M. 471/99 [23]:
+  - **Quali punti sono nell'area.** Il rapporto dà le coordinate dei punti nel sistema Gauss-Boaga [24]. Le abbiamo confrontate con i punti delle analisi di Ilva (calcolo nostro, approssimato: togliendo circa 2.020.000 m dall'Est, i pozzi Pz18 e Pz35 cadono a 10–15 m dai punti dove Ilva indica gli stessi pozzi nel 2022) [24][4]. Risultato: 17 sondaggi profondi 20 m e 2 campioni di top soil sono dentro l'area o sul suo bordo ovest, verso la gravina; la metà est dell'area non è stata indagata; i sondaggi a mano sono nel fondo della gravina, appena fuori (calcolo nostro) [24][4].
+  - **Terreno**, in quei punti: **berillio** fino a 6,0 (limite 2) e **stagno** fino a 2,9 (limite 1) in superficie, in 2 sondaggi e nei 2 top soil; **selenio** poco sopra il limite (fino a 3,3, limite 3) in 3 sondaggi, dalla superficie fino a 20 m; nessun superamento per idrocarburi e IPA [23]. Per il rapporto i pianori ai lati della gravina hanno solo metalli, mentre il fondo della gravina ha anche IPA e idrocarburi pesanti [23].
+  - **Acqua sotterranea** (a circa 100–107 m dalla bocca dei pozzi): **cromo esavalente** a 14,3 µg/L in Pz4, 10,2 in Pz18 e 28,9 in Pz35, con un limite di 5; in Pz43 era 0,8 [23]. In tutta la zona indagata il cromo esavalente era oltre il limite in 14 pozzi su 19, fino a 36,8 µg/L [23]. Nel pozzo "Bianco 2", al bordo nord dell'area, **idrocarburi totali** a 61 µg/L, contro un valore di riferimento di 10 [23][24].
+  - **Dopo**: nel 2022 Ilva ha trovato Pz4 e Pz43 inutilizzabili e li ha chiusi con cemento; nell'acqua di Pz18 e Pz35, e dei suoi due pozzi nuovi, non ha trovato cromo esavalente oltre i limiti [4].
 - **Da dove viene l'inquinamento:** nessun documento lo dice. Il piano iniziale ipotizzava inquinanti "da fonti esterne, da ricadute o da valori di fondo" [4]. Non verificato.
 
 ### 3. Chi lo frequenta?
@@ -82,7 +89,8 @@ Valori confrontati con i limiti per le aree verdi e residenziali, in mg/kg [4][7
 ## Date principali
 | Data | Cosa succede | Fonte |
 |---|---|---|
-| 2005–2006 | Prime analisi (71 sondaggi) e pozzi del Comune di Statte | [4] |
+| 2005 | Prime analisi di Ilva (71 sondaggi) | [4] |
+| dicembre 2005 – novembre 2006 | Indagine sulla Gravina di Leucaspide: 4 pozzi nell'area, cromo esavalente oltre i limiti in 3 | [23] |
 | 8 ottobre 2020 | Ilva invia il piano delle analisi | [3] |
 | **27 gennaio 2021** | **Decreto n. 17**: piano approvato, risultati attesi entro 6 mesi | [3] |
 | settembre–dicembre 2021 | Permessi per area protetta, parco e taglio della vegetazione | [4] |
@@ -98,6 +106,7 @@ Valori confrontati con i limiti per le aree verdi e residenziali, in mg/kg [4][7
 | 19 giugno 2024 | Ilva invia il piano di controllo dell'acqua per tutte le sue aree (almeno 2 anni) | [17] |
 | dicembre 2024 – marzo 2025 | Nuovi pozzi "in fase di pianificazione", poi "in fase di avvio" | [17][18] |
 | fine 2025 | Secondo Ilva, pozzi di controllo in completamento | [1] |
+| 30 novembre 2026 | Il Comune di Statte: nessuna nota al Ministero sull'uso dell'area; ci manda il rapporto del 2007 | [22] |
 
 ## Fonti
 Tutti i documenti del Ministero su quest'area sono nell'archivio https://bonifichesiticontaminati.mite.gov.it/ricerca/ — SIN "Taranto", ID Area **3884** (Ilva la chiama "ID 08") [5]. Controllato il 2 ottobre 2026: l'ultimo documento è del 16 febbraio 2024.
@@ -142,28 +151,39 @@ Tutti i documenti del Ministero su quest'area sono nell'archivio https://bonific
 
 [20] Ilva S.p.A. in A.S., *Aggiornamento Piano Ambientale Aree Escluse – Osservatorio del 29.03.2023* (aggiornato al 22 marzo 2023, dati finanziari al 28 febbraio 2023), pag. 12 del PDF ("Recap interventi in corso o pianificati"), trasmesso al Ministero dell'Ambiente con nota dei Commissari straordinari del 23 marzo 2023 (prot. MASE 44917 del 24/03/2023), https://osservatorioilva.mite.gov.it/it/Home/DocumentDownload?IdDocumento=330 (archivio zip) — copia in `fonti/2023-03_ilva-as_aggiornamento-osservatorio-ilva-aree-escluse.pdf`
 
+[21] Comune di Statte, Settore Assetto del territorio, Ambiente e SUAP (arch. Daniele Biffino), *Richieste di accesso civico generalizzato e di accesso all'informazione ambientale. Primo riscontro*, prot. 21082 del 10/11/2026, paragrafo 2 (risposta a nostre richieste, non pubblicata online) — copia in `fonti/2026-11_comune-statte_primo-riscontro-foia-pip-gravina-aree-verdi.pdf`
+
+[22] Comune di Statte, Il Segretario generale, *Riscontro Sua istanza di riesame ai sensi dell'art. 5 comma 7 del D.Lgs. 33 del 2013*, prot. 22648 del 30/11/2026, punto 3 "Prot. 18875 (Area a verde Nord)" (risposta alla nostra richiesta di riesame, non pubblicata online) — copia in `fonti/2026-11_comune-statte_riesame-foia-pip-gravina-aree-verdi.pdf`
+
+[23] Sviluppo Italia Aree Produttive S.p.A., A.T.I. Theolab S.r.l. – Ecosud S.r.l., *Rapporto delle attività di caratterizzazione ambientale (ai sensi del D.M. 471/99) del sito Gravina Leucaspide – Comune di Statte (TA)*, RC_22_06 Rev. 00, gennaio 2007, relazione, pagine 3–4 (premessa), 17–18 (attività), 24 e 28 (campioni scelti da ARPA), 36 e 40 (risultati), 42–43 (conclusioni), 63, 71 e 88–92 (tabella 8, terreni) e 86 (tabella 14, acque sotterranee) del PDF; mandato dal Comune di Statte con la lettera del 30 novembre 2026 [22] (allegato al punto 3), non pubblicato online — copia in `fonti/2007-01_sviluppo-italia_caratterizzazione-gravina-leucaspide-relazione.pdf`
+
+[24] Sviluppo Italia Aree Produttive S.p.A., Ecosud S.r.l., *Elenco punti di indagine* (allegato 2 del rapporto [23], coordinate Gauss-Boaga), pagine 9–14 del PDF "Allegato Documenti punto 3-d" mandato dal Comune di Statte con la lettera del 30 novembre 2026 [22], non pubblicato online — copia (solo le pagine 9–14) in `fonti/2007-01_sviluppo-italia_caratterizzazione-gravina-leucaspide-coordinate-punti.pdf`. Le coordinate in UTM sono un calcolo nostro.
+
 ## Cosa non sappiamo
-1. [blocca] **Che cosa dicono i nuovi pozzi sull'acqua sotterranea?** Da questi controlli, ogni tre mesi per almeno due anni, dipende la nuova analisi di rischio [1][17]. Il cromo esavalente trovato nell'acqua in passato [3] non è ricomparso nei controlli del 2022, che però hanno usato solo 4 pozzi, nessuno al confine a valle [4]. Il piano di controllo dell'acqua del 19 giugno 2024 [17] e i risultati dei nuovi pozzi non sono pubblici. Non verificato.
+1. [blocca] **Che cosa dicono i nuovi pozzi sull'acqua sotterranea?** Da questi controlli, ogni tre mesi per almeno due anni, dipende la nuova analisi di rischio [1][17]. Nel 2006 il cromo esavalente era oltre il limite in 3 dei 4 pozzi dell'area, fino a 28,9 µg/L con un limite di 5 [23]; nel 2022 non è ricomparso, neanche negli stessi pozzi Pz18 e Pz35, ma i controlli hanno usato solo 4 pozzi, nessuno al confine a valle [4]. Il piano di controllo dell'acqua del 19 giugno 2024 [17] e i risultati dei nuovi pozzi non sono pubblici. Non verificato.
 2. [altra] **Dove sono esattamente le zone contaminate, e quanto sono grandi?** Le mappe sono negli allegati dell'analisi di rischio, ma Ilva stessa vuole fare saggi per capire quanto è estesa la contaminazione [10]. Non verificato.
 3. [altra] **L'area è davvero recintata?** Ilva dice "segnalata e delimitata" [4]; nessun ente lo ha verificato, e i rifiuti abbandonati fanno pensare che qualcuno ci entri [1]. Non verificato.
 4. [altra] **Da dove vengono berillio, zinco, arsenico e solventi?** Nessuna fonte lo dice. Non verificato.
 5. [altra] **Quanti rifiuti abbandonati ci sono, di che tipo, e quanto è costato toglierli?** Le fonti dicono solo che ci sono [1]. Non verificato.
 6. [altra] **Quanto è stato speso dopo febbraio 2023?** Le ultime cifre di Ilva sono di quel mese [20]; nessuna fonte trovata dà cifre successive. Non verificato.
-7. [altra] **Che uso dà il Comune a quest'area?** Il decreto chiedeva ai Comuni di esprimersi [3]; per quest'area non abbiamo trovato la risposta. Non verificato.
+7. [altra] **Le analisi del 2006 sono state controllate da ARPA, e quei pozzi sono stati controllati di nuovo prima del 2022?** Il rapporto del 2007 scrive che ARPA stava scegliendo i campioni da ricontrollare [23]. Il Comune di Statte ci ha mandato solo il rapporto, senza la validazione di ARPA né controlli successivi [22]. Non verificato.
 8. [fonti] **L'analisi di rischio è "in corso" o archiviata?** La relazione di Ilva del 2025 scrive che è stata inviata il 20 luglio 2023 e che è "in corso" [1]. Secondo il Ministero la nota di Ilva è del 6 luglio (ricevuta l'11) e la pratica è stata **archiviata** il 16 febbraio 2024 [5][12]. Ilva scrive anche che i pareri erano di "ARPA, ISPRA e ASL" [1]: erano di ARPA, ISPRA e INAIL [9][12]. Gli stessi errori sono nelle relazioni di dicembre 2024 e marzo 2025 [17][18], mentre quella di dicembre 2023 dava le date giuste [16].
 
-### Bozza di richiesta di accesso civico (FOIA) n. 1 — da inviare tu
+### Bozza di richiesta di accesso civico (FOIA) n. 1 — seguito, da inviare tu
+La prima richiesta al Comune (15 ottobre 2026) ha avuto risposta il 10 e il 30 novembre 2026: nessuna nota al Ministero sull'uso dell'area, rinvio al PUG, rapporto del 2007 sulla Gravina di Leucaspide con gli allegati; per rifiuti, recinzione e nuovi pozzi il Comune chiede una richiesta motivata [21][22]. Questa bozza chiede quello che manca, spiegando l'interesse ambientale.
+
 **A:** Comune di Statte — email ordinaria del Servizio Ecologia e ambiente ambiente@comune.statte.ta.it, in copia la Segreteria generale segreteria@comune.statte.ta.it (indirizzi verificati il 7 ottobre 2026 sulla [pagina Contatti](https://www.comune.statte.ta.it/contatti)). Con l'email ordinaria la richiesta va firmata e accompagnata dalla copia di un documento d'identità.
 
-> Oggetto: Richiesta di accesso civico generalizzato e di accesso all'informazione ambientale – "Area a verde Nord" di ILVA in A.S. presso la Gravina di Leucaspide (Foglio 7), destinazione urbanistica, rifiuti abbandonati, recinzione e piezometri
+> Oggetto: Richiesta di accesso all'informazione ambientale e di accesso civico generalizzato – "Area a verde Nord" di ILVA in A.S. presso la Gravina di Leucaspide (Foglio 7): piezometri del 2006, nuovi piezometri, rifiuti abbandonati e recinzione – seguito della nota prot. 22648 del 30/11/2026
 >
-> Il/La sottoscritto/a [nome e cognome], ai sensi dell'art. 5, comma 2, del D.Lgs. 33/2013 e dell'art. 3 del D.Lgs. 195/2005, chiede di ricevere i seguenti documenti o, in mancanza, i dati, relativi all'"Area a verde Nord" di ILVA S.p.A. in A.S. (Comune di Statte, Foglio 7, particelle 26, 27, 38, 773, 1121 e 1157; SIN di Taranto, ID area 3884):
+> Il/La sottoscritto/a [nome e cognome], ai sensi dell'art. 3 del D.Lgs. 195/2005 e dell'art. 5, comma 2, del D.Lgs. 33/2013, ringraziando per i documenti trasmessi con nota prot. 22648 del 30/11/2026, chiede di ricevere i seguenti documenti o, in mancanza, i dati, relativi all'"Area a verde Nord" di ILVA S.p.A. in A.S. (Comune di Statte, Foglio 7, particelle 26, 27, 38, 773, 1121 e 1157; SIN di Taranto, ID area 3884).
 >
-> 1. **Destinazione urbanistica.** La nota con cui il Comune ha indicato la destinazione d'uso dell'area, come chiesto dal decreto del Ministero dell'Ambiente n. 17 del 27/01/2021 (approvazione del piano di caratterizzazione), oppure, se non c'è, il certificato di destinazione urbanistica rilasciato a ILVA per le particelle indicate.
-> 2. **Rifiuti abbandonati.** Le segnalazioni, i verbali della Polizia locale, le eventuali ordinanze e le comunicazioni di ILVA sulla rimozione dei rifiuti abbandonati nell'area dal 2021 a oggi, con quantità, tipo di rifiuti e formulari, se disponibili.
-> 3. **Recinzione e accessi.** Eventuali comunicazioni o titoli edilizi presentati da ILVA per recintare o delimitare l'area, e gli atti da cui risulti se l'area è oggi recintata e segnalata.
-> 4. **Nuovi piezometri.** Eventuali titoli, comunicazioni o nulla osta presentati da ILVA dal 2024 per realizzare nuovi piezometri nell'area, con la data di rilascio.
-> 5. **Piezometri comunali.** La relazione e i risultati delle analisi delle acque dei piezometri realizzati dal Comune nel 2006 nell'area, per le indagini sulla Gravina di Leucaspide (anche sul cromo esavalente), e gli eventuali campionamenti successivi.
+> La richiesta riguarda lo stato delle acque sotterranee e del suolo di un'area del SIN di Taranto a circa 100 metri dalle abitazioni di Statte, dentro il Parco "Terra delle Gravine": nel rapporto di caratterizzazione della Gravina di Leucaspide (gennaio 2007) trasmesso dal Comune, i piezometri Pz4, Pz18 e Pz35, che si trovano nell'area, superavano il limite per il cromo esavalente. Le informazioni servono a far conoscere ai cittadini lo stato di queste matrici ambientali e i controlli eseguiti.
+>
+> 1. **Piezometri del 2006.** La nota con cui ARPA Puglia ha validato (o non validato) le analisi del rapporto del 2007, e gli eventuali campionamenti dei piezometri Pz4, Pz18, Pz35 e Pz43 eseguiti dal Comune o per suo conto dopo il 2006; in mancanza, l'indicazione che non ci sono.
+> 2. **Nuovi piezometri.** Le comunicazioni di ILVA al Comune, dal 2024, sulla posizione e sulla realizzazione dei nuovi piezometri nell'area, e l'eventuale assenso del Comune, con la data.
+> 3. **Rifiuti abbandonati.** Le segnalazioni, le eventuali ordinanze e le comunicazioni di ILVA sui rifiuti abbandonati nell'area dal 2021 a oggi, con quantità e tipo di rifiuti, se indicati.
+> 4. **Recinzione.** L'eventuale CILA o altra comunicazione presentata da ILVA per recintare o delimitare l'area (data, protocollo, esito).
 >
 > Se alcuni documenti sono già pubblicati, basta indicare il link. Se l'ente non detiene alcuni documenti, chiede di indicarlo. Chiede l'accoglimento parziale per i punti non soggetti a limiti. Se l'ufficio competente è un altro, chiede di inoltrare la richiesta e di comunicare il numero di protocollo assegnato.
 >

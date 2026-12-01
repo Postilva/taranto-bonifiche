@@ -1,15 +1,15 @@
 # A8 – Area a verde ovest (lungo la strada provinciale per Statte)
-*Stato scheda: approvata — aggiornata all'11 novembre 2026*
+*Stato scheda: approvata — aggiornata al 1 dicembre 2026*
 
 ## A che punto è
 ### Finora
 Terreno e acqua sotterranea sono stati analizzati nel 2021, con ARPA presente, che ha validato i risultati nel 2022 [5][1]. Per il terreno l'analisi di rischio di Ilva stessa dice «contaminato» [5]. Secondo Ilva, da dicembre 2025 ci sono 5 nuovi pozzi per controllare l'acqua [1][13].
 
 ### Cosa manca
-L'analisi di rischio del 2023 non è stata approvata: con ipotesi più prudenti ARPA e ISPRA vedono rischi oltre i limiti, per esempio per alcuni metalli [8][9][10]. Nel novembre 2025, scavando un pozzo, è uscito materiale portato dall'uomo fino a 21 metri di profondità, mentre nel 2021 sembrava arrivare al massimo a 6 [18]. Il terreno non è recintato e al confine nord ci sono rifiuti abbandonati [1][17].
+L'analisi di rischio del 2023 non è stata approvata: con ipotesi più prudenti ARPA e ISPRA vedono rischi oltre i limiti, per esempio per alcuni metalli [8][9][10]. Nel novembre 2025, scavando un pozzo, è uscito materiale portato dall'uomo fino a 21 metri di profondità, mentre nel 2021 sembrava arrivare al massimo a 6 [18]. Il terreno non è recintato e al confine nord ci sono rifiuti edilizi abbandonati, in parte sul terreno privato vicino [1][17][28].
 
 ### Adesso
-Prima di una nuova analisi di rischio ARPA chiede un nuovo piano di indagini (gennaio 2026) [17][18]. Ilva ha in programma la recinzione e la rimozione dei rifiuti, ancora da fare; per ora taglia solo le fasce contro gli incendi [1].
+Prima di una nuova analisi di rischio ARPA chiede un nuovo piano di indagini (gennaio 2026) [17][18]. Ilva ha in programma la recinzione e la rimozione dei rifiuti, ancora da fare; per ora taglia solo le fasce contro gli incendi [1]. Nel marzo 2024 Ilva e i proprietari del terreno vicino si erano accordati per togliere insieme i rifiuti sul confine [28]: nessun documento dice che sia stato fatto.
 
 ## Che posto è
 Un terreno incolto di circa 6,8 ettari (come 9-10 campi da calcio) nel Comune di Statte, tra la fabbrica e la zona artigianale (PIP) di Statte, lungo la strada provinciale 48 [4][5][8].
@@ -22,7 +22,7 @@ Le analisi del 2021 hanno trovato nella metà ovest del terreno PCB, metalli (ta
 - **Ministero dell'Ambiente** (MASE, Direzione generale economia circolare e bonifiche): guida la procedura e decide [3][10].
 - **ARPA Puglia** e **ISPRA**: controllano le analisi sul posto e danno i pareri tecnici sull'ambiente [8][9][13][17].
 - **INAIL**: ha dato il parere sulla salute dei lavoratori [7]. Nell'archivio del Ministero non ci sono pareri di ISS né dell'ASL su quest'area.
-- **Comune di Statte**: deve dire quale uso urbanistico vale per l'area (e quindi quali limiti di legge applicare); questa risposta è stata chiesta dal decreto del 2021 ed è arrivata solo a fine 2025–inizio 2026 [3][14][15][16].
+- **Comune di Statte**: deve dire quale uso urbanistico vale per l'area (e quindi quali limiti di legge applicare); questa risposta è stata chiesta dal decreto del 2021 ed è arrivata solo a fine 2025–inizio 2026 [3][14][15][16]. Segue anche i rifiuti abbandonati sul terreno privato confinante a nord [27][28].
 
 ## Cosa è stato fatto
 **Analizzato, non bonificato né messo in sicurezza: per l'analisi di rischio di Ilva stessa il terreno è "contaminato", e quella del 2023 non è stata approvata.** [5][8][9][10]
@@ -65,11 +65,15 @@ Il terreno è stato confrontato con due limiti diversi: quelli per le **aree ver
 - **Ma non è recintata.** Già nel 2020 Ilva scriveva che l'area era "priva di recinzioni" e soggetta ad abbandono di rifiuti [4]. Nel 2023 Ilva ha scritto che il sito "è precluso all'accesso" di estranei [11]; ARPA ha risposto che **non è interamente recintato**, che spesso non c'è nessuna recinzione e a tratti c'è solo il guard-rail della strada [13]. Nel 2025 Ilva stessa scrive che l'area "risulta accessibile a chiunque" [1].
 - Per questo ARPA chiede di calcolare il rischio anche per **chi ci va per svago** (per esempio a passeggiare), non solo per i lavoratori [8][13]. - **La recinzione aspetta da sei anni.** Il primo ordine è il n. 673 del **30 ottobre 2020**; il Comune di Statte ha dato l'ok ai lavori (CILA) [21]. Nel 2022 la prima ditta ha chiesto di rinegoziare il contratto scaduto, Ilva ha dovuto verificare il confine con l'area espropriata da SNAM e il 15 dicembre 2022 ha incaricato il direttore dei lavori [20]. Poi, durante i sopralluoghi, sono saltati fuori i rifiuti, e da allora i lavori sono fermi [20][21][22]. Nel 2025 Ilva scrive di aver assegnato l'ordine il "17 luglio" (senza anno), ma ripete che non può farla finché non si tolgono i rifiuti [1][17].
 - **I rifiuti abbandonati**: nel 2020 erano "modesti" (pneumatici, inerti, legno vicino all'ingresso) [4]. Dal 2022 c'è un cumulo al confine nord, a cavallo con il terreno del vicino, che va tolto insieme al vicino per evitare crolli [1][20]. Come è andata, secondo Ilva [20][21][22][1]:
-  - a fine 2022 Ilva scrive che il terreno vicino è **del Comune di Statte** [20]; nel 2023 parla invece di "proprietà di terzi" [21]. Il Comune ci ha scritto che il terreno a nord (foglio 51, particella 32) **non è suo** [25];
+  - a fine 2022 Ilva scrive che il terreno vicino è **del Comune di Statte** [20]; nel 2023 parla invece di "proprietà di terzi" [21]. Il Comune ci ha scritto che il terreno a nord (foglio 51, particella 32) **non è suo** [25]: è di **privati**, una persona e due società [27];
+  - dopo una segnalazione, l'8 febbraio 2023 il Comune ha avviato contro i proprietari della particella 32 la procedura per i rifiuti abbandonati (articolo 192 del Codice dell'ambiente); nel sopralluogo del 1° marzo 2023 ha trovato "mobilio, plastica e materiale edilizio" [27];
   - il 12 maggio 2023 Ilva ha dato l'ordine per togliere i rifiuti dalla sua parte (ordine n. 97/23, ditta Fratelli Semeraro), da fare insieme al vicino [21];
-  - dopo due solleciti di Ilva, il Comune di Statte ha emesso un'**ordinanza** di rimozione contro i proprietari del terreno vicino: secondo il Comune, per la particella 32 è stata emessa l'ordinanza del sindaco **n. 26 del 28 luglio 2023** [25][26]; il 20 dicembre 2023 il Comune ha chiuso la pratica dicendo che i rifiuti erano stati tolti, ma **quelli sul confine sono rimasti** [21]. Ilva annunciava una richiesta di riesame al Comune [21];
-  - il 6 marzo 2024 c'è stato un sopralluogo con il Comune e i vicini; a fine 2024 il Comune aspettava il rilievo topografico dei vicini [22]. Nel 2025 i rifiuti sono ancora lì [1];
-  - quantità e tipo dei rifiuti: non verificato.
+  - dopo due solleciti di Ilva, il Comune di Statte ha emesso un'**ordinanza** di rimozione contro i proprietari del terreno vicino: secondo il Comune, per la particella 32 è stata emessa l'ordinanza del sindaco **n. 26 del 28 luglio 2023** [25][26];
+  - **i proprietari hanno tolto i rifiuti tra il 5 e l'11 settembre 2023**: 7 carichi portati da una ditta di trasporto a due impianti di recupero, a Statte e a Taranto [27]. In tutto circa **79 tonnellate** secondo le pesate degli impianti (calcolo nostro): circa 74 tonnellate di rifiuti misti da costruzione e demolizione, 3,6 di imballaggi misti e 0,9 di rifiuti ingombranti, tutti indicati come non pericolosi da chi li ha consegnati [27]. Nei documenti non ci sono analisi dei rifiuti [27]. Le foto del 5 e del 20 settembre 2023 mostrano il terreno prima con i rifiuti e poi ripulito [27];
+  - il 25 settembre 2023 i proprietari hanno mandato al Comune i formulari dei rifiuti e le foto; con la nota del **20 dicembre 2023** il Comune ha chiuso la pratica "positivamente", scrivendo che i rifiuti erano stati tolti [27]. La nota è andata anche a Polizia locale, ARPA, Regione e a un tecnico di Ilva [27]. Ma secondo Ilva **quelli sul confine sono rimasti** [21]. Ilva annunciava una richiesta di riesame al Comune [21];
+  - il **6 marzo 2024** il Comune ha fatto un sopralluogo con Ilva e uno dei proprietari (l'altra società era assente) [28]. Sulla particella 32 c'erano ancora "rifiuti edilizi"; il verbale scrive che la particella confina con la particella 10 "di proprietà Ilva in AS" [28]. Le foto mostrano cumuli di mattoni e calcinacci lungo il confine, segnato con un nastro bianco e rosso [28]. Le parti si sono accordate per togliere insieme i rifiuti lungo il confine, ognuno nella sua parte: dopo la verifica del confine da parte dei tecnici del vicino, avrebbero preparato un piano di rimozione, poi da eseguire, con un "eventuale provvedimento" del Comune [28];
+  - a fine 2024 il Comune aspettava il rilievo topografico dei vicini [22]. Nel 2025 i rifiuti sono ancora lì [1];
+  - quanti rifiuti restano sul confine: non verificato.
 
 ### 4. È uscita dal SIN?
 **No.** Il decreto n. 249 dell'11 dicembre 2024, che ha tolto alcune aree dal SIN (il "Sito di interesse nazionale" da bonificare), elenca solo aree nel Comune di Taranto: la particella di Statte di quest'area non c'è [19]. Il piano del 2022 di Ilva la indica dentro il SIN [2].
@@ -96,16 +100,18 @@ Il terreno è stato confrontato con due limiti diversi: quelli per le **aree ver
 | luglio–novembre 2021 | Sondaggi e prelievi, con ARPA | [5] |
 | novembre–dicembre 2022 | ARPA valida i risultati | [5] |
 | 15 dicembre 2022 | Incarico al direttore dei lavori della recinzione; poi si trovano i rifiuti al confine nord | [20] |
+| 8 febbraio e 1 marzo 2023 | Il Comune di Statte avvia la procedura per i rifiuti sul terreno a nord e li trova al sopralluogo | [27] |
 | 1 marzo 2023 | Ilva invia risultati e analisi di rischio | [6] |
 | 15 marzo 2023 | Il Ministero chiede al Comune di Statte di indicare l'uso dell'area | [6] |
 | aprile–maggio 2023 | Pareri di INAIL, ARPA e ISPRA | [7][8][9] |
 | 15 maggio 2023 | Il Ministero comunica i motivi che impediscono l'approvazione | [10] |
 | 9 e 16 giugno 2023 | Ilva farà una nuova analisi di rischio; il Ministero annuncia l'archiviazione della pratica | [11][12] |
-| 7 e 13 novembre 2023 | ARPA d'accordo sui 5 nuovi pozzi; il Ministero chiede a Ilva di procedere | [13][17] |
 | 12 maggio 2023 | Ordine di Ilva per togliere i rifiuti dalla sua parte, da fare insieme al vicino | [21] |
 | 28 luglio 2023 | Ordinanza del sindaco n. 26 sul terreno a nord (particella 32) | [25][26] |
-| 20 dicembre 2023 | Il Comune di Statte chiude la pratica dei rifiuti del vicino; quelli sul confine restano | [21] |
-| 6 marzo 2024 | Sopralluogo con il Comune di Statte per i rifiuti | [1][22] |
+| 5–11 settembre 2023 | I proprietari del terreno a nord tolgono circa 79 tonnellate di rifiuti (calcolo nostro) | [27] |
+| 7 e 13 novembre 2023 | ARPA d'accordo sui 5 nuovi pozzi; il Ministero chiede a Ilva di procedere | [13][17] |
+| 20 dicembre 2023 | Il Comune di Statte chiude la pratica dei rifiuti del vicino; secondo Ilva quelli sul confine restano | [27][21] |
+| 6 marzo 2024 | Sopralluogo del Comune: ancora rifiuti edilizi sul confine; accordo per toglierli insieme | [28][22] |
 | 19 marzo e 23 aprile 2024 | Il Comune approva la posizione dei nuovi pozzi; nulla osta di SNAM | [22] |
 | 8 settembre 2025 | Ilva diffida il Comune di Statte a indicare l'uso dell'area | [14] |
 | 13–25 novembre 2025 | Pozzo PZ8: riporto fino a 21 m; sopralluogo ARPA | [18] |
@@ -167,26 +173,35 @@ Tutti i documenti del Ministero su quest'area sono nell'archivio https://bonific
 
 [26] Comune di Statte, Albo pretorio, pubblicazione n. 815/2023, *Ordinanza sindacale n. 26 del 28/07/2023*, «Rimozione e lo smaltimento dei rifiuti speciali pericolosi e non pericolosi abbandonati in modo incontrollato in agro del comune di Statte. Foglio di mappa n. 51 particella 32 [...] – Art. 192 del D. Lgs 152/06», https://www.halleyweb.com/statte/mc/mc_p_dettaglio.php?id_pubbl=10050 (testo scansionato con i nomi dei proprietari privati: non copiato in `fonti/`)
 
+[27] Comune di Statte, Settore Sviluppo sostenibile e Tutela del territorio e dell'ambiente, *Avvio di procedimento istruttorio – art. 7 Legge n. 241/1990 e ex art. 192 del D.Lgs 152/2006 – Terreni siti in agro di Statte, censiti catastalmente al foglio di mappa n. 51 p.lla 32 Subalterno 4 – Conclusione del Procedimento*, prot. 21050 del 20/12/2023, con allegati: formulari dei rifiuti e scontrini di pesata del 5–11 settembre 2023, report fotografico del 5 e 20 settembre 2023 (pagine 1–26 del PDF ricevuto); mandata a noi con la lettera [29] (non pubblicata online) — copia, con i dati personali oscurati, in `fonti/2023-12_comune-statte_conclusione-procedimento-rifiuti-area-verde-ovest.pdf`
+
+[28] Comune di Statte, *Verbale di sopralluogo* del 06/03/2024 (convocazione con nota prot. 2728 del 14/02/2024), foglio 51, particella 32, con report fotografico (pagine 27–34 del PDF ricevuto); mandato a noi con la lettera [29] (non pubblicato online) — copia, con i dati personali oscurati, in `fonti/2024-03_comune-statte_verbale-sopralluogo-area-verde-ovest.pdf`
+
+[29] Comune di Statte, Il Segretario Generale, *Riscontro Sua istanza di riesame ai sensi dell'art. 5 comma 7 del D.Lgs 33 del 2013*, prot. 22648 del 30/11/2026, punto 2 (risposta alla nostra richiesta di riesame, non pubblicata online) — copia in `fonti/2026-11_comune-statte_riesame-foia-pip-gravina-aree-verdi.pdf`
+
 ## Cosa non sappiamo
 1. [blocca] **Quali limiti valgono: quelli per le aree verdi o quelli per le aree industriali?** Da cinque anni non è chiaro. Il Comune di Statte ha risposto solo dopo una diffida di Ilva, e la sua proposta deve ancora essere valutata dagli enti [14][16]. ARPA, nel 2022, aveva validato i risultati confrontando tutta l'area con i limiti per le aree verdi [20]. ARPA e ISPRA fanno notare che, con i limiti industriali, quasi tutti i valori trovati sarebbero in regola, tranne il tallio e i PCB misurati da ARPA [8][9]. La scelta cambia molto il risultato.
-2. [altra] **Quanti rifiuti ci sono al confine nord, e di chi è il terreno?** Quanti sono e di che tipo, non lo dice nessuno. Nel 2022 Ilva scrive che il terreno vicino è del Comune di Statte, ma il Comune ci ha scritto che non è suo e che per quel terreno il 28 luglio 2023 è stata emessa l'ordinanza n. 26 [20][25]. Il Comune non dice di chi è il terreno [25]. Il Comune ha chiuso la pratica a dicembre 2023, ma i rifiuti sul confine sono ancora lì, e con loro resta ferma la recinzione [21][1]. Non verificato.
-3. [altra] **Da dove vengono PCB, tallio e diossine, e il riporto profondo trovato nel 2025?** Nessuna fonte lo dice. Non verificato.
-4. [altra] **Che cosa dicono i nuovi pozzi del 2025 sull'acqua sotterranea?** I risultati non sono pubblici. Il decreto del 2021 voleva i pozzi coordinati con il progetto di messa in sicurezza della falda della zona PIP di Statte, che è fermo [3] (vedi scheda [PIP Statte](pip-statte.md)). Non verificato.
-5. [altra] **Quanto è stato speso dopo febbraio 2023?** Le ultime cifre di Ilva sono di quel mese [24]; nessuna fonte trovata dà cifre successive. Non verificato.
-6. [fonti] **L'analisi di rischio è "in corso" o archiviata?** La relazione di Ilva del 2025 scrive che è "in corso" e che le integrazioni sono state chieste il 13 novembre 2023 "in funzione dei pareri di ARPA, ISPRA e ASL" [1]. In realtà a maggio 2023 il Ministero ha comunicato i motivi che impedivano di approvare la prima analisi di rischio, e la pratica è stata archiviata [10][12]; i pareri erano di INAIL, ARPA e ISPRA (nell'archivio non c'è un parere dell'ASL) [10]; la richiesta del 13 novembre 2023 riguardava i nuovi pozzi chiesti da ARPA [17]. La relazione non parla del riporto trovato fino a 21 m nel novembre 2025 [1][18].
-7. [fonti] **L'area è recintata?** Ilva nel 2023 dice che estranei non possono entrare; ARPA e la stessa relazione di Ilva del 2025 dicono il contrario [11][13][1].
-8. [fonti] **Qual è il limite per i PCB?** Nella relazione di Ilva è scritto "60 mg/kg"; ARPA ha corretto: è 0,06 mg/kg per le aree verdi (5 per quelle industriali) [5][8].
+2. [altra] **Quanti rifiuti restano al confine nord, e quando verranno tolti?** Nel settembre 2023 i proprietari privati del terreno vicino hanno tolto circa 79 tonnellate di rifiuti (calcolo nostro), ma il 6 marzo 2024 il Comune ha trovato ancora rifiuti edilizi lungo il confine [27][28]. Quel giorno Ilva e il vicino si sono accordati su un piano di rimozione comune, dopo la verifica del confine; a fine 2024 il Comune aspettava il rilievo dei vicini e nel 2025 i rifiuti erano ancora lì [28][22][1]. Quanti sono, nessun documento lo dice, e finché restano è ferma anche la recinzione [1].
+3. [fonti] **Il Comune ha controllato che i rifiuti fossero stati tolti?** La nota del 20 dicembre 2023 chiude la pratica "dalle risultanze della documentazione consegnata" (formulari e foto) e, per dire che i rifiuti erano stati tolti, cita il sopralluogo del 1° marzo 2023, cioè quello in cui i rifiuti erano stati trovati, sei mesi prima della rimozione [27]. Nei documenti mandati dal Comune non c'è un sopralluogo dopo la rimozione [27][29]. Secondo Ilva, invece, i rifiuti sul confine erano rimasti [21], e il Comune li ha visti il 6 marzo 2024 [28].
+4. [altra] **Da dove vengono PCB, tallio e diossine, e il riporto profondo trovato nel 2025?** Nessuna fonte lo dice. Non verificato.
+5. [altra] **Che cosa dicono i nuovi pozzi del 2025 sull'acqua sotterranea?** I risultati non sono pubblici. Il decreto del 2021 voleva i pozzi coordinati con il progetto di messa in sicurezza della falda della zona PIP di Statte, che è fermo [3] (vedi scheda [PIP Statte](pip-statte.md)). Non verificato.
+6. [altra] **Quanto è stato speso dopo febbraio 2023?** Le ultime cifre di Ilva sono di quel mese [24]; nessuna fonte trovata dà cifre successive. Non verificato.
+7. [fonti] **L'analisi di rischio è "in corso" o archiviata?** La relazione di Ilva del 2025 scrive che è "in corso" e che le integrazioni sono state chieste il 13 novembre 2023 "in funzione dei pareri di ARPA, ISPRA e ASL" [1]. In realtà a maggio 2023 il Ministero ha comunicato i motivi che impedivano di approvare la prima analisi di rischio, e la pratica è stata archiviata [10][12]; i pareri erano di INAIL, ARPA e ISPRA (nell'archivio non c'è un parere dell'ASL) [10]; la richiesta del 13 novembre 2023 riguardava i nuovi pozzi chiesti da ARPA [17]. La relazione non parla del riporto trovato fino a 21 m nel novembre 2025 [1][18].
+8. [fonti] **L'area è recintata?** Ilva nel 2023 dice che estranei non possono entrare; ARPA e la stessa relazione di Ilva del 2025 dicono il contrario [11][13][1].
+9. [fonti] **Qual è il limite per i PCB?** Nella relazione di Ilva è scritto "60 mg/kg"; ARPA ha corretto: è 0,06 mg/kg per le aree verdi (5 per quelle industriali) [5][8].
 
-### Bozza di richiesta di accesso civico (FOIA) n. 1 — da inviare tu
+### Bozza di richiesta di accesso civico (FOIA) n. 1 — seguito, da inviare tu
+La prima richiesta al Comune (15 ottobre 2026) ha avuto risposta il 10 e il 30 novembre 2026: ordinanza n. 26/2023, nota di chiusura del 20/12/2023 con formulari e foto, verbale del 06/03/2024 [25][29]. Questa bozza chiede quello che manca.
+
 **A:** Comune di Statte — email ordinaria del Servizio Ecologia e ambiente ambiente@comune.statte.ta.it, in copia la Segreteria generale segreteria@comune.statte.ta.it (indirizzi verificati il 7 ottobre 2026 sulla [pagina Contatti](https://www.comune.statte.ta.it/contatti)). Con l'email ordinaria la richiesta va firmata e accompagnata dalla copia di un documento d'identità.
 
-> Oggetto: Richiesta di accesso civico generalizzato e di accesso all'informazione ambientale – Area a verde ovest lungo la SP 48 (Foglio 51, particella 10), rifiuti abbandonati al confine nord e recinzione
+> Oggetto: Richiesta di accesso civico generalizzato e di accesso all'informazione ambientale – Area a verde ovest lungo la SP 48 (Foglio 51, particella 10) e terreno confinante (Foglio 51, particella 32): rifiuti rimasti lungo il confine e recinzione – seguito della nota prot. 22648 del 30/11/2026
 >
-> Il/La sottoscritto/a [nome e cognome], chiede di ricevere i seguenti documenti o, in mancanza, i dati, relativi all'"Area a verde ovest SP Statte" di ILVA S.p.A. in A.S. (Comune di Statte, Foglio 51, particella 10; SIN di Taranto) e al terreno confinante a nord:
+> Il/La sottoscritto/a [nome e cognome], ai sensi dell'art. 3 del D.Lgs. 195/2005 e dell'art. 5, comma 2, del D.Lgs. 33/2013, ringraziando per i documenti trasmessi con nota prot. 22648 del 30/11/2026, chiede di ricevere i seguenti documenti o, in mancanza, i dati (con i dati personali oscurati, se necessario):
 >
-> 1. **Ordinanza sui rifiuti.** L'ordinanza di rimozione dei rifiuti abbandonati emessa nel 2023 sul fondo confinante a nord con la particella 10 (con i dati personali oscurati, se necessario) e gli atti con cui è stata chiusa la pratica, compresa la comunicazione inviata a ILVA il 20/12/2023 e la documentazione dell'avvenuta rimozione (quantità, tipo di rifiuti, formulari).
-> 2. **Rifiuti ancora presenti.** L'eventuale istanza di riesame presentata da ILVA dopo il 20/12/2023 e la risposta del Comune; il verbale del sopralluogo del 06/03/2024 con ILVA e i confinanti; il rilievo topografico dei confinanti, se consegnato; gli atti successivi sulla rimozione dei rifiuti rimasti lungo il confine.
-> 3. **Proprietà del terreno confinante.** Se il terreno confinante a nord, dove si trovano i rifiuti, è di proprietà comunale (nella relazione trimestrale di ILVA del 4° trimestre 2022 è indicato come "Comune di Statte").
+> 1. **Verifica della rimozione del 2023.** Eventuali verbali di sopralluogo eseguiti dal Comune o dalla Polizia locale dopo la rimozione dei rifiuti di settembre 2023 e prima della nota di conclusione prot. 21050 del 20/12/2023; in mancanza, l'indicazione che non sono stati eseguiti.
+> 2. **Riesame chiesto da ILVA.** L'eventuale istanza di ILVA in A.S. presentata dopo il 20/12/2023 sui rifiuti rimasti lungo il confine e la risposta del Comune, compresa la nota di convocazione prot. 2728 del 14/02/2024.
+> 3. **Dopo il sopralluogo del 06/03/2024.** Il rilievo topografico o la verifica del confine tra le particelle 10 e 32, il piano di rimozione dei rifiuti concordato tra le parti, gli eventuali provvedimenti del Comune e ogni atto successivo sulla rimozione dei rifiuti edilizi lungo il confine, con la quantità stimata.
 > 4. **Recinzione.** La CILA presentata da ILVA per la recinzione perimetrale dell'area (data, protocollo, esito) e ogni comunicazione successiva sulla sua realizzazione.
 > 5. **Controlli.** Eventuali verbali di sopralluogo o segnalazioni di Polizia locale, ASL o ARPA sull'abbandono di rifiuti e sull'accesso di estranei all'area, dal 2020 a oggi.
 >
