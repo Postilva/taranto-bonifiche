@@ -3,7 +3,7 @@
 
 - **Nome ufficiale:** Suoli dello stabilimento di Acciaierie d'Italia
 - **Numero grande:** 3 anni · senza un documento nuovo · dal 24 ottobre 2023 · conta dal 2023-10-24 [5][13]
-- **Passi:** a metà, a metà, a metà, non fatto, non fatto · siamo al passo 1 · Dopo più di vent'anni, nemmeno il primo passo è finito. [1][3][10][16]
+- **Passi:** a metà, a metà, non fatto, non fatto, non fatto · siamo al passo 1 · Dopo più di vent'anni, nemmeno il primo passo è finito. [1][3][16]
 - **Anteprima:** 1.050 ettari mai bonificati. Le analisi non sono nemmeno finite.
 - **Condividi:** Il terreno sotto l'ex Ilva di Taranto: mai bonificato, nessun documento nuovo dal 24 ottobre 2023. A che punto è:
 

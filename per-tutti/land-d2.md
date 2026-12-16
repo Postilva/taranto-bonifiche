@@ -3,7 +3,7 @@
 
 - **Nome ufficiale:** Land D2 (area verde vicino alla Statale 7 Appia)
 - **Numero grande:** 0 · lavori di bonifica · non servono, dice il Ministero, finché l'area resta com'è [2]
-- **Passi:** fatto, fatto, non previsto, non previsto, non previsto · siamo al passo 3 · Il Ministero l'ha dichiarata «non contaminata»: gli altri passi non servono, finché resta com'è. [2]
+- **Passi:** fatto, fatto, non previsto, non previsto, non previsto · niente «siamo qui» · Il Ministero l'ha dichiarata «non contaminata»: gli altri passi non servono, finché resta com'è. [2]
 - **Anteprima:** Dichiarato «non contaminato». Ma solo finché nessuno ci fa un parco.
 - **Condividi:** A Taranto c'è un terreno dell'Ilva dichiarato «non contaminato», ma solo finché resta recintato. Perché:
 

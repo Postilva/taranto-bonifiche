@@ -843,7 +843,7 @@ def scrivi_soldi(fondi, schede, gruppo_di, short):
 
     def chip(sid):
         s = per_id[sid]
-        return f'<a class="area g{gruppo_di.get(s["code"], "A")}" href="r/{sid}.html"><b>{elenco_codici(s["codes"], gruppo_di)}</b>{html.escape(nome_breve(s))}</a>'
+        return f'<a class="area g{gruppo_di.get(s["code"], "A")}" href="s/{sid}.html"><b>{elenco_codici(s["codes"], gruppo_di)}</b>{html.escape(nome_breve(s))}</a>'
 
     # ---- le cifre dei report: si sommano solo "Soldi disponibili" e "Già spesi"; le cifre dette da Ilva a parte. Servono a
     # In breve e alla tabella delle aree di Ilva (le sezioni con le barre report per report sono state tolte il 27/10/2026)
@@ -928,10 +928,10 @@ def scrivi_soldi(fondi, schede, gruppo_di, short):
         # parte con le barre): una tabella come quella dei fondi pubblici, dalla percentuale spesa più bassa
         si = stat[True]
         def riga_i(s, cf, d, sp):
-            return (f'<tr><td><a class="fr-n" href="r/{s["id"]}.html"><b class="g{gruppo_di.get(s["code"], "A")}">{elenco_codici(s["codes"], gruppo_di)}</b>{html.escape(nome_breve(s))}</a></td>'
+            return (f'<tr><td><a class="fr-n" href="s/{s["id"]}.html"><b class="g{gruppo_di.get(s["code"], "A")}">{elenco_codici(s["codes"], gruppo_di)}</b>{html.escape(nome_breve(s))}</a></td>'
                     f'<td>{fra(d)}</td><td>{fra(sp)}</td><td>{pct_spesi(cf)}</td></tr>')
         def riga_nd(s, d, sp, motivo):
-            return (f'<tr><td><a class="fr-n" href="r/{s["id"]}.html"><b class="g{gruppo_di.get(s["code"], "A")}">{elenco_codici(s["codes"], gruppo_di)}</b>{html.escape(nome_breve(s))}</a>'
+            return (f'<tr><td><a class="fr-n" href="s/{s["id"]}.html"><b class="g{gruppo_di.get(s["code"], "A")}">{elenco_codici(s["codes"], gruppo_di)}</b>{html.escape(nome_breve(s))}</a>'
                     f'<small>{html.escape(motivo, quote=False)}</small></td><td>{fra(d) if d else "?"}</td><td>{fra(sp) if sp else "?"}</td><td>?</td></tr>')
         # nella finestra "Nel fondo" (deciso il 31/10/2026), accanto ai soldi previsti per le aree di Ilva: le cifre di Ilva
         # sono stanziamenti, non spese; dentro i soldi usciti ("al massimo") c'è solo la parte spesa
@@ -1047,7 +1047,7 @@ def scrivi_soldi(fondi, schede, gruppo_di, short):
             sid = pp[0]["id"]
             anni = (str(n) if n else "&lt;1") if r["aperta"] else ("✓ " + (str(n) if n else "&lt;1"))
             resto = ", ".join(f'{g[3].lower()} ' + pct_q(v, r["q"]).replace("circa il ", "").replace("tutto", "100%") for g, v in sorted(gruppi, key=lambda gv: -gv[1]) if g[0] != "pagati")   # il resto della quota, a parole
-            return (f'<tr><td><a class="fr-n" href="r/{sid}.html"><b class="g{gruppo_di.get(per_id[sid]["code"], "A")}">{elenco_codici(per_id[sid]["codes"], gruppo_di)}</b>{html.escape(nome_breve(per_id[sid]))}</a>'
+            return (f'<tr><td><a class="fr-n" href="s/{sid}.html"><b class="g{gruppo_di.get(per_id[sid]["code"], "A")}">{elenco_codici(per_id[sid]["codes"], gruppo_di)}</b>{html.escape(nome_breve(per_id[sid]))}</a>'
                     f'<small>{euro_breve(r["q"])} · {html.escape(pp[0]["f"]["punto"]["chi"])}</small></td><td>{r["dal"]}</td><td class="{"" if r["aperta"] else "ok"}">{anni}</td>'
                     f'<td><b>pagati {pct_q(pag, r["q"]).replace("circa il ", "").replace("tutto", "100%")}</b>{f"<small>{resto}</small>" if resto else ""}</td></tr>')
         parte3 = ('<table class="resta-tab fp-tab"><thead><tr><th>Quota</th><th>Dal</th><th>Anni</th><th>A che punto</th></tr></thead><tbody>'

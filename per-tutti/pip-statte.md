@@ -3,7 +3,7 @@
 
 - **Nome ufficiale:** Zona PIP di Statte: messa in sicurezza dei rifiuti industriali e della falda profonda
 - **Numero grande:** 0 € · spesi dei 124 milioni del nuovo intervento · al 30 giugno 2026 [2][17]
-- **Passi:** fatto, fatto, a metà, non fatto, non fatto · siamo al passo 3 · Si è solo pompato via dell'olio dall'acqua sotto terra. I rifiuti sono ancora nella cava. [5][22][35][36]
+- **Passi:** a metà, fatto, a metà, non fatto, non fatto · siamo al passo 3 · Si è solo pompato via dell'olio dall'acqua sotto terra. I rifiuti sono ancora nella cava. [5][22][35][36]
 - **Anteprima:** Previsti 124 milioni, spesi zero. I rifiuti sono ancora nella cava.
 - **Condividi:** A Statte c'è una vecchia cava piena di rifiuti industriali. Previsti 124 milioni, a giugno 2026 spesi zero. A che punto è, con le fonti:
 

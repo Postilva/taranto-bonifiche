@@ -3,7 +3,7 @@
 
 - **Nome ufficiale:** Area di deposito traversine ferroviarie "UA27" (Statte)
 - **Numero grande:** 0 · analisi pubbliche · Ilva le dice fatte entro il 2018 [4][5][11]
-- **Passi:** a metà, non si sa, a metà, non fatto, non fatto · siamo al passo 1 · Sono state portate via le traversine. Che il terreno sia pulito lo dice solo Ilva. [2][11][12]
+- **Passi:** a metà, non fatto, a metà, non fatto, non fatto · siamo al passo 1 · Sono state portate via le traversine. Che il terreno sia pulito lo dice solo Ilva. [11][12][14]
 - **Anteprima:** Nel 2009 ARPA trovò inquinanti sotto le traversine. Oggi è «pulito», ma lo dice Ilva.
 - **Condividi:** Dentro l'ex Ilva, a Statte, c'era un deposito di traversine dei treni. Nel 2009 ARPA ci trovò inquinanti. Oggi è «pulito», ma lo dice solo Ilva:
 

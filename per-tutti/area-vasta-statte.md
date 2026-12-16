@@ -3,7 +3,7 @@
 
 - **Nome ufficiale:** Area vasta di Statte: terreni contaminati fuori dal SIN
 - **Numero grande:** 9 anni · senza lavori da quando si sa del rischio · dal 26 maggio 2017 · conta dal 2017-05-26 [1]
-- **Passi:** fatto, fatto, a metà, non fatto, non fatto · siamo al passo 3 · Si sa che in alcune zone c'è rischio. Per chiudere il problema ci sono stati solo divieti, scaduti nel 2018. [1][2]
+- **Passi:** a metà, a metà, non fatto, non fatto, non fatto · siamo al passo 1 · Non si sa ancora dove sono le zone inquinate: le nuove analisi dei campi, pagate dal 2021, non sono partite. Ci sono stati solo divieti, scaduti nel 2018. [1][6][10]
 - **Anteprima:** Rischio «inaccettabile» in alcune zone. Solo divieti, scaduti nel 2018.
 - **Condividi:** La terra di Statte: dal 2017 si sa che in alcune zone il rischio è «inaccettabile». Nessun lavoro. A che punto è, con le fonti:
 

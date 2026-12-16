@@ -3,7 +3,7 @@
 
 - **Nome ufficiale:** Cimitero San Brunone
 - **Numero grande:** 6 anni · di lavori fermi · dal 21 agosto 2020 · conta dal 2020-08-21 [3]
-- **Passi:** fatto, fatto, non fatto, a metà, non fatto · siamo al passo 3 · I lavori per togliere la terra sono partiti e si sono fermati a metà. Il problema non è mai stato chiuso. [3][5][14][22]
+- **Passi:** fatto, fatto, a metà, a metà, non fatto · siamo al passo 3 · Ci sono solo recinzioni e teli sulla terra scavata. I lavori per toglierla sono partiti e si sono fermati a metà. [3][14][22][24]
 - **Anteprima:** Bonifica ferma. Mancano 8 milioni e una data per ripartire.
 - **Condividi:** Il cimitero dei Tamburi, a Taranto: bonifica ferma dal 21 agosto 2020. A che punto è, con le fonti:
 

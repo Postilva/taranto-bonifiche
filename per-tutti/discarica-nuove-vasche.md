@@ -3,7 +3,7 @@
 
 - **Nome ufficiale:** Discarica Nuove Vasche
 - **Numero grande:** 2.850 t · di materiali con amianto · messi dentro dal 2007 al 2010 (calcolo nostro) [17]
-- **Passi:** non si sa, non si sa, a metà, non previsto, non previsto · siamo al passo 1 · È una discarica chiusa e coperta, non una bonifica: i rifiuti restano lì. Cosa ci sia dentro si sa solo in parte. [17][19][20]
+- **Passi:** a metà, non si sa, a metà, non previsto, non previsto · siamo al passo 1 · È una discarica chiusa e coperta, non una bonifica: i rifiuti restano lì. Cosa ci sia dentro si sa solo in parte. [17][19][20]
 - **Anteprima:** Dentro ci sono 2.850 tonnellate di materiali con amianto. I controlli dopo il 2017 non sono pubblici.
 - **Condividi:** La discarica Nuove Vasche dell'Ilva, a Statte: chiusa e coperta, con dentro circa 2.850 tonnellate di materiali con amianto. Cosa dicono i controlli di oggi, non si sa:
 

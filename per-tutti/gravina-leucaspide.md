@@ -3,7 +3,7 @@
 
 - **Nome ufficiale:** Gravina di Leucaspide e "Vecchie Vasche" (sotto sequestro)
 - **Numero grande:** 4 anni · dal via libera alle analisi · a fine 2025 non erano ancora partite · conta dal 2022-10-06 [1][2]
-- **Passi:** a metà, non si sa, non fatto, non fatto, non fatto · siamo al passo 1 · Siamo ancora al primo passo: ci sono solo indagini, le analisi complete non sono partite. [1][2][19]
+- **Passi:** a metà, non fatto, non fatto, non fatto, non fatto · siamo al passo 1 · Siamo ancora al primo passo: ci sono solo indagini, le analisi complete non sono partite. [1][2][19]
 - **Anteprima:** Colline di rifiuti della fabbrica in una valle di Statte. A fine 2025 le analisi non erano partite.
 - **Condividi:** La gravina di Leucaspide, a Statte: colline di rifiuti della vecchia Italsider, sotto sequestro dal 2018. Le analisi approvate nel 2022 a fine 2025 non erano partite. A che punto è:
 

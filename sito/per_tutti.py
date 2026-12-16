@@ -45,6 +45,7 @@ def leggi(path):
                 l=a_[0]; d['codici']+= [f'{l}{i}' for i in range(int(a_[1:]),int(re.sub(r'\D','',b_))+1)]
             else: d['codici'].append(a_)
     agg=re.search(r'aggiornata a(?:l|ll\')\s*([^*]+)\*',s); d['agg']=agg.group(1).strip() if agg else ''
+    d['agg']=re.sub(r"^l'",'',d['agg'])
     def campo(n):
         m=re.search(r'^- \*\*'+n+r':\*\*\s*(.+)$',s,re.M); return m.group(1).strip() if m else ''
     d['ufficiale']=campo('Nome ufficiale'); d['numero']=campo('Numero grande'); d['passi']=campo('Passi')
@@ -79,13 +80,21 @@ def grande(num):
     n=html.escape(p[0]); cosa=html.escape(p[1]) if len(p)>1 else ''; sotto=html.escape(' · '.join(p[2:])) if len(p)>2 else ''
     if dal: return f'<div class="bzferm v3live" data-dal="{dal}" data-coda="{sotto}"><span class="bzn">{n}</span><span class="bzt">{cosa}<span class="v3sub">{sotto}</span></span></div>'
     return f'<div class="bzferm"><span class="bzn">{n}</span><span class="bzt">{cosa}<span>{sotto}</span></span></div>'
+def tappa(k):
+    """Il passo «siamo qui»: lo stesso della tappa sulla mappa (fase() in comune.js); None se il percorso è finito."""
+    if k[4]=='done' or k[3]=='done' or (k[3]=='no' and k[1]=='done'): return None
+    if k[2]=='done': return 3
+    if k[1]=='done': return 2
+    if k[0]=='done': return 1
+    return 0
+
 def percorso(slug,passi_md,src):
     p=[x.strip() for x in pulisci(passi_md).split(' · ')]
     frase=html.escape(p[-1]) if p else ''
     st=STEPS.get(slug)
     if not st or (p and p[0].lower().startswith('nessuno')):
         return f'<div class="k4box"><h3>Il percorso di una bonifica</h3><p><b>{frase}</b></p>{src}</div>'
-    k=[x[0] for x in st]; qui=next((i for i,x in enumerate(k) if x in('todo','part')),None)
+    k=[x[0] for x in st]; qui=tappa(k)
     li=''
     for i,((t,sub),s) in enumerate(zip(PASSI,k)):
         cl,lab=ST[s]; h='<span class="here">siamo qui</span>' if i==qui else ''
@@ -119,6 +128,9 @@ def req_html(r):
     return f'<div class="v3r"><div class="w">N. {r["n"]} · inviata il {r["il"]} · {html.escape(r["a"])}</div><p class="q">{html.escape(r["cosa"])}</p>{st}<p class="es">{html.escape(prima)}</p></div>'
 
 MESI = {'gennaio':1,'febbraio':2,'marzo':3,'aprile':4,'maggio':5,'giugno':6,'luglio':7,'agosto':8,'settembre':9,'ottobre':10,'novembre':11,'dicembre':12}
+def al(data):   # «al 24 novembre», «all'11 novembre»
+    if re.match(r'1\b', data): return 'al 1°' + data[1:]
+    return ("all'" if re.match(r'(8|11)\b', data) else 'al ') + data
 RQ = richieste()
 
 def mappa(d):
@@ -132,7 +144,10 @@ def mappa(d):
             f'<figcaption>{cap} <a href="{m}">Apri nella mappa ›</a><small>{CRED}{" · contorno © OpenStreetMap" if p["posizione"]=="stab" else ""}</small></figcaption></figure>')
 
 def corpo(d):
-    tec = f'../r/{d["slug"]}.html'
+    # il report per chi studia: il PDF (strumenti/report_pdf.py); se manca, il report tecnico del sito
+    pdf = f"{R}/sito/s/report/{d['slug']}.pdf"
+    tec = f'report/{d["slug"]}.pdf' if os.path.exists(pdf) else f'../r/{d["slug"]}.html'
+    kb = f' ({os.path.getsize(pdf)//1024:,} KB)'.replace(',', '.') if os.path.exists(pdf) else ''
     src = f'<a class="k4src" href="{tec}">Da dove lo sappiamo ›</a>'
     req = [r for r in RQ if set(r['aree']) & set(d['codici'])]
     cod0 = (d['codici'] or [''])[0]
@@ -140,7 +155,7 @@ def corpo(d):
     condividi = html.escape(d['condividi'])
     url = f'{SITO_URL}s/{d["slug"]}.html'
     m = [f'<main class="bzmk">',
-         f'<div class="k4top"><a class="bzback" href="../mappa.html#{cod0}">← Mappa</a><a class="bzback k4dl" href="{tec}">Report tecnico ›</a></div>',
+         f'<div class="k4top"><a class="bzback" href="../mappa.html#{cod0}">← Mappa</a><a class="bzback k4dl" href="{tec}" download><svg width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M12 4v11M7 10l5 5 5-5M5 20h14\"/></svg>Scarica il report</a></div>',
          f'<h1>{html.escape(d["nome"])}</h1><p class="k4off">{html.escape(pulisci(d["ufficiale"]))} · scheda {" ".join(d["codici"])}</p>',
          '<div class="k4b">'+''.join(f'<div class="{c}"><span class="dq">{html.escape(q)}</span><span class="da"><b>{a}</b> {t}</span></div>' for q,c,a,t in d['domande'])+'</div>'+src,
          mappa(d), grande(d['numero']) if d['numero'] else '',
@@ -149,10 +164,10 @@ def corpo(d):
          '<p class="k4sec">Come siamo arrivati qui</p><div class="k4box"><ol class="k4tl">'+''.join(f'<li class="{"stop" if s else ""}"><b>{html.escape(a)}</b><span>{t}</span></li>' for a,t,s in d['storia'])+f'</ol>{lim}{src}</div>',
          f'<div class="k4box"><h3>I soldi</h3><p>{d["soldi"]}</p>{src}</div>' if d['soldi'] else '',
          ('<p class="k4sec">Cosa ha chiesto Postilva</p><div class="v3req">'+''.join(req_html(r) for r in req)+'</div>') if req else '',
-         f'<div class="v3upd" style="margin-top:16px"><b>Aggiornata al {html.escape(d["agg"])}</b><span>Ultima novità · {d["novita"]}</span></div>',
-         f'<a class="btn2 k4rep" href="{tec}">Per chi studia: il report tecnico <small>tutti i dettagli e le fonti</small></a>',
+         f'<div class="v3upd" style="margin-top:16px"><b>Aggiornata {html.escape(al(d["agg"]))}</b><span>Ultima novità · {d["novita"]}</span></div>',
+         f'<a class="btn2 k4rep" href="{tec}" download>Per chi studia: il report in PDF <small>tutti i dettagli e le fonti{kb}</small></a>',
          f'<div class="v3share"><button type="button" data-t="{condividi}">Condividi</button><a href="https://wa.me/?text={condividi}%20{url}" target="_blank" rel="noopener">WhatsApp</a></div>',
-         '<p class="bzupd">Ogni frase ha la sua fonte: «Da dove lo sappiamo» porta al report tecnico.</p></main>']
+         '<p class="bzupd">Ogni frase ha la sua fonte: «Da dove lo sappiamo» scarica il report, con l\'elenco delle fonti.</p></main>']
     return '\n'.join(x for x in m if x)
 
 def scrivi_schede():
@@ -180,6 +195,9 @@ def scrivi_schede():
         t = t.replace('<meta property="og:title" content="Report · Bonifiche Ilva">', f'<meta property="og:title" content="{titolo}">')
         t = t.replace(f'<meta property="og:url" content="{SITO_URL}report.html">', f'<meta property="og:url" content="{url}">')
         t = re.sub(r'(<meta (?:name|property)="(?:og:)?description" content=")[^"]*', lambda m: m.group(1)+desc, t)
+        if os.path.exists(f"{R}/sito/s/og/{d['slug']}.jpg"):   # l'anteprima dell'area (per WhatsApp e Facebook), fatta con l'immagine fissa
+            t = t.replace(f'content="{SITO_URL}anteprima.jpg"', f'content="{SITO_URL}s/og/{d["slug"]}.jpg"')
+            t = re.sub(r'(<meta property="og:image:alt" content=")[^"]*', lambda m: m.group(1)+a(f'{d["nome"]}: {d["anteprima"]}'), t)
         if t.count(url) < 2: sys.exit('report.html è cambiata: non riesco a scrivere titolo e indirizzo delle schede per tutti')
         t += '<link rel="stylesheet" href="per-tutti.css?v=1">\n'
         pg = ('<!-- Scritta da sito/per_tutti.py a partire da per-tutti/'+d['slug']+'.md: non modificare a mano. -->\n'

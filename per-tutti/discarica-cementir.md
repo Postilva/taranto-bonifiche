@@ -3,7 +3,7 @@
 
 - **Nome ufficiale:** Discarica ex cava Cementir
 - **Numero grande:** 3 anni · senza certificato · dal 30 giugno 2023, quando i lavori erano finiti secondo Ilva · conta dal 2023-06-30 [27]
-- **Passi:** non si sa, non si sa, a metà, non previsto, non fatto · siamo al passo 1 · Dei primi due passi le fonti non dicono niente. I rifiuti sono stati coperti, ma nessuno l'ha certificato. [1][18]
+- **Passi:** a metà, non si sa, a metà, non previsto, non fatto · siamo al passo 1 · Ci sono solo le indagini fatte da Ilva durante i lavori. I rifiuti sono stati coperti, ma nessuno l'ha certificato. [1][8][18]
 - **Anteprima:** Rifiuti dell'Ilva coperti con un telo, nessun certificato. E l'acqua sotto terra si pompa ogni settimana.
 - **Condividi:** La discarica ex Cementir di Taranto: i rifiuti dell'Ilva sono stati coperti, ma nessun ente ha certificato i lavori. A che punto è:
 

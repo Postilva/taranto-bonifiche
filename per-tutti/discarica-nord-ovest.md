@@ -3,7 +3,7 @@
 
 - **Nome ufficiale:** Discarica Nord-Ovest, con l'area ex Fintecna e le aree vicine
 - **Numero grande:** 1 anno · senza un cantiere che risulti · dal progetto approvato il 16 dicembre 2025 · conta dal 2025-12-16 [2][5]
-- **Passi:** a metà, non si sa, a metà, non previsto, non fatto · siamo al passo 1 · Le analisi non sono finite. C'è il progetto per coprire i rifiuti, ma nessuna fonte dice che i lavori siano partiti. Toglierli non è previsto. [1][2][5]
+- **Passi:** a metà, non si sa, non fatto, non previsto, non fatto · siamo al passo 1 · Le analisi non sono finite. C'è il progetto per coprire i rifiuti, ma nessuna fonte dice che i lavori siano partiti. Toglierli non è previsto. [1][2][5]
 - **Anteprima:** Progetto approvato da un anno. Nessuna fonte dice che i lavori siano partiti.
 - **Condividi:** La Discarica Nord-Ovest dell'ex Ilva, a Statte: progetto approvato il 16 dicembre 2025, ma nessuna fonte dice che i lavori siano partiti. A che punto è, con le fonti:
 

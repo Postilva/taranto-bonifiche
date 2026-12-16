@@ -3,7 +3,7 @@
 
 - **Nome ufficiale:** Mar Piccolo: bonifica dell'"Area 170 ha" con ecodragaggio (con la Marina Militare)
 - **Numero grande:** 22 anni · da quando si è deciso di bonificarlo · dall'11 giugno 2004 · conta dal 2004-06-11 [17]
-- **Passi:** fatto, non si sa, non fatto, non fatto, non fatto · siamo al passo 2 · Le analisi ci sono. Del secondo passo le fonti non parlano, e sui fanghi non è partito nessun lavoro. [1][6]
+- **Passi:** a metà, non si sa, non fatto, non fatto, non fatto · siamo al passo 1 · I fanghi sono stati analizzati nel 2005, ma prima di dragarli servono nuove indagini, che non abbiamo trovato. Sui fanghi non è partito nessun lavoro. [1][6][16]
 - **Anteprima:** Nel 2004 c'erano 26 milioni per pulire questo fondale. Sono finiti quasi tutti altrove.
 - **Condividi:** Il fondale del Mar Piccolo davanti all'Arsenale, a Taranto: inquinato da PCB, arsenico e mercurio, mai bonificato. I soldi del 2004 sono andati altrove. A che punto è:
 

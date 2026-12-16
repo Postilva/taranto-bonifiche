@@ -3,7 +3,7 @@
 
 - **Nome ufficiale:** Area di deposito pneumatici fuori uso "UA26" (Statte)
 - **Numero grande:** 0 · analisi pubbliche · Ilva le dice fatte entro il 2018 [4][5][9]
-- **Passi:** a metà, non si sa, a metà, non fatto, non fatto · siamo al passo 1 · Sono stati portati via i pneumatici. Che il terreno sia pulito lo dice solo Ilva. [3][9][10]
+- **Passi:** a metà, non fatto, a metà, non fatto, non fatto · siamo al passo 1 · Sono stati portati via i pneumatici. Che il terreno sia pulito lo dice solo Ilva. [9][10][12]
 - **Anteprima:** Pneumatici portati via. Che il terreno sia pulito lo dice solo Ilva.
 - **Condividi:** Dentro l'ex Ilva, a Statte, c'era un deposito di pneumatici. Oggi risulta «non contaminato», ma lo dice solo Ilva:
 

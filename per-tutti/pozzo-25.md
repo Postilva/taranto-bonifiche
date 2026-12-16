@@ -3,7 +3,7 @@
 
 - **Nome ufficiale:** Area Pozzo 25 · area di Ilva in amministrazione straordinaria
 - **Numero grande:** 0 · lavori ordinati · per l'acqua sotto terra, che il Ministero dichiara «contaminata» [1]
-- **Passi:** fatto, fatto, a metà, non fatto, non fatto · siamo al passo 3 · Le analisi sono finite. Per l'acqua sotto terra sono previsti solo controlli e il divieto di entrare. [1][5][9]
+- **Passi:** fatto, fatto, non fatto, non fatto, non fatto · siamo al passo 3 · Le analisi sono finite. Per l'acqua sotto terra sono previsti solo controlli e il divieto di entrare. [1][5][9]
 - **Anteprima:** Il Ministero dice: acqua sotto terra «contaminata». Lavori ordinati: nessuno.
 - **Condividi:** Vicino ai Tamburi, a Taranto, il Ministero dichiara «contaminata» l'acqua sotto terra del Pozzo 25 di Ilva. Lavori ordinati: nessuno. A che punto è, con le fonti:
 

@@ -1,31 +1,32 @@
 # La terra del quartiere Tamburi
-*Per tutti · schede D1, D2, D3, D4, D5 (`interventi/tamburi-risanamento-suoli.md`) · aggiornata al 16 novembre 2026*
+*Per tutti · schede D1, D2, D3, D4, D5 (`interventi/tamburi-risanamento-suoli.md`) · aggiornata al 15 dicembre 2026*
 
 - **Nome ufficiale:** Quartiere Tamburi: risanamento dei suoli (sottoperimetri SP1–SP4)
-- **Numero grande:** 4 su 5 · zone senza il timbro finale · la quinta ce l'ha, ma il certificato non l'abbiamo ancora visto [1][10][17]
-- **Passi:** a metà, non si sa, non si sa, a metà, a metà · siamo al passo 1 · Una zona ha il timbro finale, tre lo aspettano. Le aree private sono ancora al primo passo. [1][10]
-- **Anteprima:** Lavori fatti, ma per ARPA tre zone su cinque sono ancora «contaminate».
-- **Condividi:** La terra del quartiere Tamburi, a Taranto: lavori fatti, ma per ARPA tre zone su cinque sono ancora «siti contaminati». A che punto è, con le fonti:
+- **Numero grande:** 30 cm · di terra tolta e certificata · nelle aree verdi pubbliche; sotto, e nella falda, no [22][24][25]
+- **Passi:** a metà, a metà, non si sa, a metà, a metà · siamo al passo 1 · Quattro zone hanno il timbro finale, ma solo per i primi 30 cm di terra. Le aree private sono ancora al primo passo. [1][10][22][24]
+- **Anteprima:** Tolti 30 cm di terra nelle aree verdi, con il timbro della Provincia. Falda e aree private restano da fare.
+- **Condividi:** La terra del quartiere Tamburi, a Taranto: tolti 30 cm di terra nelle aree verdi, con il certificato. Sotto, nella falda e nelle aree private, no. A che punto è, con le fonti:
 
 ## Quattro domande
-- **È inquinata?** [sì] **In tre zone su cinque, sì.** · Per ARPA (2026) SP1, SP2 e SP3 sono ancora «siti contaminati». Per le aree private di SP2 non si sa. [1][10]
-- **È stata bonificata?** [a metà] **Solo una zona, SP4.** · Per la Regione e per ARPA è «bonificata», con un certificato del 2020. Noi non l'abbiamo ancora visto. [1][10][17]
+- **È inquinata?** [a metà] **Sotto i primi 30 cm, sì.** · Il certificato vale solo per lo strato di superficie: per ARPA in SP4 c'è un rischio fino a un metro. L'anagrafe di ARPA (2026) dà ancora SP1, SP2 e SP3 «contaminati». [10][22][25]
+- **È stata bonificata?** [a metà] **Solo i primi 30 cm delle aree verdi pubbliche.** · La Provincia l'ha certificato per SP1, SP2 e SP3 (2019) e per SP4 (2020): abbiamo visto i certificati. In SP4 alcune aree del progetto non sono state fatte. Le aree private e la falda no. [22][24][25]
 - **Chi deve farlo?** [neutro] **Il Comune di Taranto,** · per le aree pubbliche. Per le aree private di SP2 non è indicato nessuno. [1]
-- **Quando?** [non si sa] **Non si sa.** · Per SP1, SP2 e SP3 il Comune ha chiesto il timbro finale. A settembre 2026 non era ancora arrivato. [1][10]
+- **Quando?** [non si sa] **Non si sa.** · Per le aree private di SP2 non è indicato nessuno: sono «in fase di accertamento» dal 2005. [1][10]
 
 ## Riquadri
-- **I lavori** · Nel 2016–2017 il Comune ha fatto lavori sulla terra di tre zone (i «sottoprogetti» 1, 2 e 3). Lo Stato li ha pagati: **1,5 milioni**. · Cosa sia stato tolto non si sa: il progetto non l'abbiamo visto. [11][12][14]
+- **I lavori** · Nel 2016–2017 il Comune ha fatto lavori sulla terra di tre zone (i «sottoprogetti» 1, 2 e 3). Lo Stato li ha pagati: **1,5 milioni**. · È stata tolta terra con PCB, tallio e piombo, sostituita con terra pulita. [11][12][14][23]
 - **Per chi ci va** · Nel 2013 alcune aree del quartiere erano **chiuse per motivi sanitari** da ordinanze del Sindaco. · Quali, e se valgano ancora, non si sa. [4][5]
 
 ## Come siamo arrivati qui
 - 2005 · Cominciano le pratiche per risanare la terra del quartiere, divisa in zone. [1]
 - 2016–17 · Il Comune fa i lavori. Lo Stato glieli rimborsa nel 2018. [12][14]
-- 2020 · La Regione: SP4 «bonificato». Per SP1, SP2 e SP3 il Comune ha chiesto il timbro finale. [1]
+- 2019 · La Provincia certifica SP1, SP2 e SP3, solo per i primi 30 cm di terra. [22]
+- 2020 · La Provincia certifica anche SP4. In alcune aree i lavori non sono stati fatti. [24][25]
 - 2024 · Dentro SP4 il campo sportivo Atleti Azzurri diventa un sito a parte, «contaminato». [10]
-- 2026 · [fermo] Per ARPA è tutto come nel 2020: SP1, SP2 e SP3 senza timbro finale. [10]
+- 2026 · [fermo] L'anagrafe di ARPA dà ancora SP1, SP2 e SP3 «contaminati». Aree private e falda: nessun passo avanti. [10]
 
 ## I soldi
 Nel 2018 lo Stato (Ministero delle Infrastrutture) ha rimborsato al Comune **1,5 milioni** per i lavori dei «sottoprogetti» 1, 2 e 3. Quanto sia costato tutto, non si sa. [14]
 
 ## Ultima novità
-19/11 · La Provincia ha respinto l'opposizione di Ilva: ci manderà gli atti sui certificati. [20]
+14/12 · La Provincia ci ha mandato i due certificati e le relazioni di ARPA. [21]
