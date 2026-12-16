@@ -1,0 +1,130 @@
+{
+"acciaierie-italia-falda": {
+"codice": "C2",
+"posizione": "stab"
+},
+"acciaierie-italia-suoli": {
+"codice": "C1",
+"posizione": "stab"
+},
+"amianto-stabilimento": {
+"codice": "C35",
+"posizione": "stab"
+},
+"area-pneumatici-ua26": {
+"codice": "D16",
+"posizione": "uff"
+},
+"area-traversine-ua27": {
+"codice": "D17",
+"posizione": "uff"
+},
+"area-vasta-statte": {
+"codice": "D8",
+"posizione": "uff"
+},
+"area-verde-nord": {
+"codice": "A9",
+"posizione": "uff"
+},
+"area-verde-ovest": {
+"codice": "A8",
+"posizione": "uff"
+},
+"atleti-azzurri-tamburi": {
+"codice": "B9",
+"posizione": "uff"
+},
+"cimitero-san-brunone": {
+"codice": "B8",
+"posizione": "uff"
+},
+"collinette-ecologiche": {
+"codice": "A15",
+"posizione": "uff"
+},
+"discarica-cementir": {
+"codice": "A4",
+"posizione": "uff"
+},
+"discarica-due-mari": {
+"codice": "A3",
+"posizione": "ind"
+},
+"discarica-nord-ovest": {
+"codice": "A2",
+"posizione": "uff"
+},
+"discarica-nuove-vasche": {
+"codice": "A7",
+"posizione": "ind"
+},
+"gravina-leucaspide": {
+"codice": "A1",
+"posizione": "uff"
+},
+"land-a": {
+"codice": "A10",
+"posizione": "uff"
+},
+"land-c": {
+"codice": "A11",
+"posizione": "uff"
+},
+"land-d1": {
+"codice": "A12",
+"posizione": "uff"
+},
+"land-d2": {
+"codice": "A16",
+"posizione": "uff"
+},
+"land-e": {
+"codice": "A13",
+"posizione": "uff"
+},
+"land-i": {
+"codice": "A18",
+"posizione": "ind"
+},
+"land-l-amastuola": {
+"codice": "A14",
+"posizione": "ind"
+},
+"mar-piccolo-area-170": {
+"codice": "B12",
+"posizione": "ind"
+},
+"mar-piccolo-gara-2018": {
+"codice": "B13",
+"posizione": "ind"
+},
+"mar-piccolo-studi": {
+"codice": "B6",
+"posizione": "ind"
+},
+"pip-statte": {
+"codice": "B10",
+"posizione": "ind"
+},
+"pozzo-25": {
+"codice": "A17",
+"posizione": "uff"
+},
+"scuole-tamburi-aree-verdi": {
+"codice": "B2",
+"posizione": "uff"
+},
+"stoccaggio-fanghi": {
+"codice": "A5",
+"posizione": "uff"
+},
+"tamburi-falda": {
+"codice": "D6",
+"posizione": "uff"
+},
+"tamburi-risanamento-suoli": {
+"codice": "D1",
+"posizione": "uff"
+}
+}

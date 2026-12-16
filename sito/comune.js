@@ -260,7 +260,8 @@ const stepsDi = (s, code) => parteDi(s, code)?.[2] || STEPS[s.id];
 const verdictDi = (s, code) => parteDi(s, code)?.[3] || s.verdict;
 const senzaNote = t => t.replace(/\s*\[\d+\]/g, "");
 // link al report di un codice: per le schede divise r/<id>.html#<codice>, così il report evidenzia la parte
-const reportHref = code => { const s = verified[code]; return reportUrl(s, parteDi(s, code) ? code : ""); };
+// le schede per tutti (s/<id>.html, scritte da per_tutti.py) sono la pagina di ogni area; il report tecnico resta in r/
+const reportHref = code => { const s = verified[code]; return s.perTutti ? `${RADICE}s/${s.id}.html` : reportUrl(s, parteDi(s, code) ? code : ""); };
 // barra delle 5 tappe in piccolo, solo da guardare (per "Parte per parte")
 const mini5Html = steps => `<span class="mini5" aria-label="${esc(steps.map(([k],i) => `${PASSI[i][2]}: ${STATO[k].label.toLowerCase()}`).join(", "))}">${steps.map(([k]) => `<i class="${k}" style="--c:var(${STATO[k].color})"></i>`).join("")}</span>`;
 // fin dove è arrivato un codice: [id, nome, cosa vuol dire] di FASI

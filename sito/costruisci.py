@@ -1482,6 +1482,7 @@ def scrivi_pagine(schede):
 
     iso = iso_data
     urls = [(SITO, OGGI.isoformat()), (SITO + "mappa.html", OGGI.isoformat()), (SITO + "soldi.html", OGGI.isoformat())] + [(f'{SITO}r/{s["id"]}.html', iso(s["updated"])) for s in schede]
+    urls += [(f'{SITO}s/{s["id"]}.html', iso(s["updated"])) for s in schede if (ROOT / "per-tutti" / f'{s["id"]}.md').exists()]
     (sito / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
                                       + "".join(f"  <url><loc>{u}</loc><lastmod>{d}</lastmod></url>\n" for u, d in urls) + "</urlset>\n", encoding="utf-8")
     (sito / "robots.txt").write_text(f"User-agent: *\nAllow: /\n\nSitemap: {SITO}sitemap.xml\n", encoding="utf-8")
@@ -1512,6 +1513,8 @@ def main():
     short = json.loads(re.search(r"^const SHORT = (\{.*\});$", (ROOT / "sito" / "comune.js").read_text(encoding="utf-8"), re.M).group(1))
     gruppo_di = {c: g for g, gg in (("A", gruppi_a), ("B", gruppi_b)) for _, cc in gg for c in cc}
     soldi_home = scrivi_soldi(fondi, schede, gruppo_di, short)
+    for s in schede:   # ha la scheda per tutti (per-tutti/<id>.md → sito/s/<id>.html)?
+        s["perTutti"] = (ROOT / "per-tutti" / f'{s["id"]}.md').exists()
     data = {"elenco": elenco, "gruppiA": gruppi_a, "gruppiB": gruppi_b, "schede": schede, "contesto": contesto, "soldi": soldi_home,
             "immagini": immagini, "richieste": {"n": len({r["n"] for r in richieste}), "enti": len(enti), "risposte": len(risposte), "al": esiti_al},
             "generato": OGGI.isoformat()}
@@ -1519,6 +1522,10 @@ def main():
           "const DATA = " + json.dumps(data, ensure_ascii=False, separators=(",", ":")) + ";\n")
     (ROOT / "sito" / "dati.js").write_text(js, encoding="utf-8")
     scrivi_pagine(schede)
+    # le schede per tutti (sito/s/), dai testi in per-tutti/: la pagina semplice di ogni area, il report tecnico resta in r/
+    import per_tutti
+    n_pt = len(per_tutti.scrivi_schede())
+    print(f"{n_pt} schede per tutti in sito/s/.")
     print(f"{len(schede)} schede approvate, {len(elenco)} righe dell'elenco, "
           f"{sum(1 for x in schede if x['coord'])} con coordinate, {sum(len(x['date']) for x in schede)} date, "
           f"{len(schede)} pagine in sito/r/.")

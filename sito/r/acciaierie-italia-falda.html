@@ -229,8 +229,8 @@
 </footer>
 
 <script src="../lib/leaflet.js"></script>
-<script src="../dati.js?v=202611172030"></script>
-<script src="../comune.js?v=202611251900"></script>
+<script src="../dati.js?v=202612161700"></script>
+<script src="../comune.js?v=202612161700"></script>
 <script>
 /* Report di un intervento: r/<id-scheda>.html (oppure #<id-scheda>-f<n> per aprire una fonte), scritta da costruisci.py
    a partire da questa pagina; i vecchi link report.html#<id-scheda> rimandano lì.
@@ -360,6 +360,7 @@ function render(s, sel){
     <header class="rp-head g${g}">
       <div class="meta"><span class="codes">${s.codes.join(" + ")}</span><span>${grpLabel(s.code)}</span>${DA_VERIFICARE.has(s.code) ? `<span class="badge expl">Legame con l'Ilva da verificare</span>` : ""}</div>
       <h1>${esc(s.title)}</h1>
+      ${s.perTutti ? `<p class="small"><a href="${RADICE}s/${s.id}.html">La versione in parole semplici: la scheda per tutti ›</a></p>` : ""}
       ${s.verdict ? `<p class="verdict">${esc(s.verdict)}</p>` : ""}
       ${parte ? `<p class="parte-qui"><span class="k">Hai aperto ${sel} · ${esc(parte[1])}</span><span><b>${esc(faseDi(s, sel)[1])}.</b> ${c(esc(parte[3]))}${LARGO.matches ? "" : ` <a href="#parte-${sel}" data-open="parte-${sel}">Parte per parte ↓</a>`}</span></p>` : ""}
       ${s.warnNote ? `<p class="small warn">⚠ ${c(esc(s.warnNote))}</p>` : ""}

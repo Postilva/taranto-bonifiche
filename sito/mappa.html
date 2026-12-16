@@ -89,8 +89,8 @@
 </dialog>
 
 <script src="lib/leaflet.js"></script>
-<script src="dati.js?v=202611172030"></script>
-<script src="comune.js?v=202611251900"></script>
+<script src="dati.js?v=202612161700"></script>
+<script src="comune.js?v=202612161700"></script>
 <script>
 /* Mappa a schermo intero. mappa.html#<codice> apre la mappa con quel pallino selezionato (es. dal "Torna alla mappa" del report). */
 document.querySelectorAll(".n-tot").forEach(el => el.textContent = TOTAL);
@@ -198,7 +198,7 @@ function pvHtml(p){
       <span class="grp"><b>${p.code}</b>${grpLabel(p.code, true)}</span>
       <span class="nm">${esc(p.name)}</span>
       ${vd ? `<p class="vd">${esc(senzaNote(vd))}</p>` : ""}
-      <a class="go" href="${reportHref(p.code)}">Leggi il report →</a>
+      <a class="go" href="${reportHref(p.code)}">Apri la scheda →</a>
     </div>`;
 }
 // computer: il riquadro sta accanto al punto, dal lato con più spazio
