@@ -30,6 +30,27 @@ STEPS = leggi_steps()
 POS = json.loads((ROOT/'sito'/'s'/'mappe'/'posizioni.json').read_text(encoding='utf-8'))
 
 def pulisci(t): return REF.sub('',t).strip()
+def refs(*testi):
+    out=[]
+    for t in testi:
+        for n in re.findall(r'\[(\d+)\]', t or ''):
+            if int(n) not in out: out.append(int(n))
+    return out
+def fonti_tecniche(slug):
+    """Le fonti della scheda tecnica interventi/<slug>.md: {n: {html, url, copia}}."""
+    c = sys.modules.get('__main__')
+    if not hasattr(c, 'leggi_fonti'):
+        sys.path.insert(0, str(ROOT/'sito')); argv, sys.argv = sys.argv, sys.argv[:1]
+        import costruisci as c
+        sys.argv = argv   # costruisci legge la data da sys.argv
+    t = (ROOT/'interventi'/f'{slug}.md').read_text(encoding='utf-8')
+    m = re.search(r'^## Fonti\s*\n(.*?)(?=^## |\Z)', t, re.M|re.S)
+    fon = {f['n']: f for f in c.leggi_fonti(m.group(1).splitlines())} if m else {}
+    for f in fon.values():   # «Stesso documento del [2]»: i link sono quelli del [2]
+        st = re.search(r'[Ss]tesso documento del \[(\d+)\]', f['html'])
+        if st and not f['url'] and not f['copia'] and int(st.group(1)) in fon:
+            g = fon[int(st.group(1))]; f['url'], f['copia'] = g['url'], g['copia']
+    return fon
 def md(t):
     t=html.escape(pulisci(t),quote=False)
     t=re.sub(r'\*\*(.+?)\*\*',r'<b>\1</b>',t); t=re.sub(r'\*(.+?)\*',r'<i>\1</i>',t)
@@ -49,6 +70,10 @@ def leggi(path):
     def campo(n):
         m=re.search(r'^- \*\*'+n+r':\*\*\s*(.+)$',s,re.M); return m.group(1).strip() if m else ''
     d['ufficiale']=campo('Nome ufficiale'); d['numero']=campo('Numero grande'); d['passi']=campo('Passi')
+    def sez0(n):
+        m=re.search(r'^## '+n+r'\s*\n(.*?)(?=^## |\Z)',s,re.M|re.S); return m.group(1) if m else ''
+    d['ref']={'domande':refs(sez0('Quattro domande'),d['numero']),'passi':refs(d['passi']),'riquadri':refs(sez0('Riquadri')),
+              'storia':refs(sez0('Come siamo arrivati qui')),'soldi':refs(sez0('I soldi')),'novita':refs(sez0('Ultima novità'))}
     d['anteprima']=pulisci(campo('Anteprima')); d['condividi']=pulisci(campo('Condividi'))
     def sez(n):
         m=re.search(r'^## '+n+r'\s*\n(.*?)(?=^## |\Z)',s,re.M|re.S); return m.group(1).strip() if m else ''
@@ -148,7 +173,20 @@ def corpo(d):
     pdf = f"{R}/sito/s/report/{d['slug']}.pdf"
     tec = f'report/{d["slug"]}.pdf' if os.path.exists(pdf) else f'../r/{d["slug"]}.html'
     kb = f' ({os.path.getsize(pdf)//1024:,} KB)'.replace(',', '.') if os.path.exists(pdf) else ''
-    src = f'<a class="k4src" href="{tec}">Da dove lo sappiamo ›</a>'
+    FON = fonti_tecniche(d['slug'])
+    def src(chiave):
+        ns = [n for n in d['ref'][chiave] if n in FON]
+        if not ns: return ''
+        li = []
+        for n in ns:
+            f = FON[n]; ln = []
+            if f['url']: ln.append(f'<a href="{html.escape(f["url"])}" target="_blank" rel="noopener">documento originale ↗</a>')
+            if f['copia']: ln.append(f'<a href="{html.escape(f["copia"])}" target="_blank" rel="noopener">la nostra copia ↗</a>')
+            if not ln: ln.append('<span>nessun link pubblico al documento</span>')
+            li.append(f'<li><b>[{n}]</b> {f["html"]}<span class="k4fl">{" ".join(ln)}</span></li>')
+        q = 'fonte' if len(ns) == 1 else 'fonti'
+        return (f'<details class="k4src"><summary>Da dove lo sappiamo · {len(ns)} {q}</summary><ol class="k4fonti">{"".join(li)}</ol>'
+                f'<a class="k4tutte" href="{tec}" download>Tutte le fonti, nel report PDF ›</a></details>')
     req = [r for r in RQ if set(r['aree']) & set(d['codici'])]
     cod0 = (d['codici'] or [''])[0]
     lim = LIM if 'limit' in Path(f"{R}/per-tutti/{d['slug']}.md").read_text(encoding='utf-8') else ''
@@ -157,17 +195,17 @@ def corpo(d):
     m = [f'<main class="bzmk">',
          f'<div class="k4top"><a class="bzback" href="../mappa.html#{cod0}">← Mappa</a><a class="bzback k4dl" href="{tec}" download><svg width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M12 4v11M7 10l5 5 5-5M5 20h14\"/></svg>Scarica il report</a></div>',
          f'<h1>{html.escape(d["nome"])}</h1><p class="k4off">{html.escape(pulisci(d["ufficiale"]))} · scheda {" ".join(d["codici"])}</p>',
-         '<div class="k4b">'+''.join(f'<div class="{c}"><span class="dq">{html.escape(q)}</span><span class="da"><b>{a}</b> {t}</span></div>' for q,c,a,t in d['domande'])+'</div>'+src,
+         '<div class="k4b">'+''.join(f'<div class="{c}"><span class="dq">{html.escape(q)}</span><span class="da"><b>{a}</b> {t}</span></div>' for q,c,a,t in d['domande'])+'</div>'+src('domande'),
          mappa(d), grande(d['numero']) if d['numero'] else '',
-         percorso(d['slug'], d['passi'], src),
-         '<div class="bztiles">'+''.join(f'<div class="bztile"><h3>{html.escape(h)}</h3><p>{a}</p>{f"<p class=bzq>{b}</p>" if b else ""}</div>' for h,a,b in d['riquadri'])+'</div>',
-         '<p class="k4sec">Come siamo arrivati qui</p><div class="k4box"><ol class="k4tl">'+''.join(f'<li class="{"stop" if s else ""}"><b>{html.escape(a)}</b><span>{t}</span></li>' for a,t,s in d['storia'])+f'</ol>{lim}{src}</div>',
-         f'<div class="k4box"><h3>I soldi</h3><p>{d["soldi"]}</p>{src}</div>' if d['soldi'] else '',
+         percorso(d['slug'], d['passi'], src('passi')),
+         '<div class="bztiles">'+''.join(f'<div class="bztile"><h3>{html.escape(h)}</h3><p>{a}</p>{f"<p class=bzq>{b}</p>" if b else ""}</div>' for h,a,b in d['riquadri'])+'</div>'+src('riquadri'),
+         '<p class="k4sec">Come siamo arrivati qui</p><div class="k4box"><ol class="k4tl">'+''.join(f'<li class="{"stop" if s else ""}"><b>{html.escape(a)}</b><span>{t}</span></li>' for a,t,s in d['storia'])+f'</ol>{lim}{src("storia")}</div>',
+         f'<div class="k4box"><h3>I soldi</h3><p>{d["soldi"]}</p>{src("soldi")}</div>' if d['soldi'] else '',
          ('<p class="k4sec">Cosa ha chiesto Postilva</p><div class="v3req">'+''.join(req_html(r) for r in req)+'</div>') if req else '',
-         f'<div class="v3upd" style="margin-top:16px"><b>Aggiornata {html.escape(al(d["agg"]))}</b><span>Ultima novità · {d["novita"]}</span></div>',
+         f'<div class="v3upd" style="margin-top:16px"><b>Aggiornata {html.escape(al(d["agg"]))}</b><span>Ultima novità · {d["novita"]}</span>{src("novita")}</div>',
          f'<a class="btn2 k4rep" href="{tec}" download>Per chi studia: il report in PDF <small>tutti i dettagli e le fonti{kb}</small></a>',
          f'<div class="v3share"><button type="button" data-t="{condividi}">Condividi</button><a href="https://wa.me/?text={condividi}%20{url}" target="_blank" rel="noopener">WhatsApp</a></div>',
-         '<p class="bzupd">Ogni frase ha la sua fonte: «Da dove lo sappiamo» scarica il report, con l\'elenco delle fonti.</p></main>']
+         '<p class="bzupd">Ogni frase ha la sua fonte: tocca «Da dove lo sappiamo» per vederle e aprire i documenti.</p></main>']
     return '\n'.join(x for x in m if x)
 
 def scrivi_schede():
@@ -199,7 +237,7 @@ def scrivi_schede():
             t = t.replace(f'content="{SITO_URL}anteprima.jpg"', f'content="{SITO_URL}s/og/{d["slug"]}.jpg"')
             t = re.sub(r'(<meta property="og:image:alt" content=")[^"]*', lambda m: m.group(1)+a(f'{d["nome"]}: {d["anteprima"]}'), t)
         if t.count(url) < 2: sys.exit('report.html è cambiata: non riesco a scrivere titolo e indirizzo delle schede per tutti')
-        t += '<link rel="stylesheet" href="per-tutti.css?v=1">\n'
+        t += '<link rel="stylesheet" href="per-tutti.css?v=2">\n'
         pg = ('<!-- Scritta da sito/per_tutti.py a partire da per-tutti/'+d['slug']+'.md: non modificare a mano. -->\n'
               + t + '\n' + barra + '\n' + corpo(d) + '\n\n' + piede + '\n<script src="per-tutti.js?v=1"></script>\n')
         (out/f'{d["slug"]}.html').write_text(pg, encoding='utf-8')

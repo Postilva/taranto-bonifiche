@@ -49,12 +49,12 @@ def eti(k):
 
 GESTORI = r"^(Ilva|Acciaierie d.Italia|ArcelorMittal|AdI)"
 ATTI = r"\b(Decreto|decreto|Determina|determina|Deliberazione|Delibera|delibera|Sentenza|sentenza|Ordinanza|ordinanza|Verbale|verbale|Conferenza di servizi|Report di validazione|Gazzetta Ufficiale|Istanze di accesso|risposta alla richiesta)\b"
-ENTI = r"^(ARPA|ISPRA|MASE|MATTM|Ministero|Regione|Provincia|Parlamento|Senato|Camera|Corte|TAR|Consiglio di Stato|Tribunale|Istituto Superiore|ISS|Prefettura|OpenCoesione|Presidenza del Consiglio|ASL|Gazzetta|INAIL|Commissione europea|Unione europea)"
+ENTI = r"^(D\.\s?Lgs|D\.\s?L\.|D\.P\.R|Legge|L\. n|Codice|Agenzia delle Entrate|ARPA|ISPRA|MASE|MATTM|Ministero|Regione|Provincia|Parlamento|Senato|Camera|Corte|TAR|Consiglio di Stato|Tribunale|Istituto Superiore|ISS|Prefettura|OpenCoesione|Presidenza del Consiglio|ASL|Gazzetta|INAIL|Commissione europea|Unione europea)"
 def tipo_fonte(testo):
     t = testo.strip()
     if re.match(GESTORI, t): return "D"
     if re.search(ATTI, t[:260]): return "A"
-    if re.match(ENTI, t): return "A"
+    if re.match(ENTI, t, re.I): return "A"
     return "D"
 
 def tipo_di(nums, tipi):
@@ -100,8 +100,16 @@ def report(slug):
     fonti_txt = S.get("Fonti", "")
     fonti = re.findall(r"^\[(\d+)\]\s*(.+?)(?=^\[\d+\]|\Z)", fonti_txt, re.M | re.S)
     tipi = {int(n): tipo_fonte(t) for n, t in fonti}
-    fonti_html = '<ol class="fonti">' + "".join(
-        f'<li><b>[{n}]</b> {eti(tipi[int(n)])} {note(md(" ".join(t.split()))[3:-4])}</li>' for n, t in fonti) + "</ol>"
+    FON = PT.fonti_tecniche(slug)   # testo e link come sul sito: originale e nostra copia
+    def li_fonte(n, t):
+        f = FON.get(int(n))
+        testo = f["html"] if f else note(md(" ".join(t.split()))[3:-4])
+        ln = []
+        if f and f["url"]: ln.append(f'<a href="{html.escape(f["url"])}">documento originale</a>')
+        if f and f["copia"]: ln.append(f'<a href="{html.escape(f["copia"])}">la nostra copia</a>')
+        lk = f' <span class="fl">{" · ".join(ln)}</span>' if ln else ""
+        return f'<li id="fonte-{n}"><b>[{n}]</b> {eti(tipi[int(n)])} {testo}{lk}</li>'
+    fonti_html = '<ol class="fonti">' + "".join(li_fonte(n, t) for n, t in fonti) + "</ol>"
 
     # copertina
     st = PT.STEPS.get(slug)
@@ -237,6 +245,8 @@ def main(scelte):
     lavori = []
     for s in slugs:
         doc, piede = report(s)
+        # i rimandi [n] portano alla fonte nell'appendice A
+        doc = re.sub(r"<sup>(.*?)</sup>", lambda m: "<sup>" + re.sub(r"\[(\d+)\]", r'<a class="rif" href="#fonte-\1">[\1]</a>', m.group(1)) + "</sup>", doc, flags=re.S)
         p = ROOT / "strumenti" / f".report-{s}.html"   # accanto a report.css, così i caratteri si trovano
         p.write_text(doc, encoding="utf-8")
         lavori.append({"html": str(p), "pdf": str(out / f"{s}.pdf"), "piede": piede})

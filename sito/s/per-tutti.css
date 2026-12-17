@@ -123,7 +123,18 @@
 .k4b .ns b{border:1px solid var(--s-part,#eab308);color:var(--s-part,#eab308)}
 .k4b .ok b{background:var(--s-done,#22c55e);color:#111}
 .k4b .ne b{border:1px solid var(--ink,#eee);color:var(--ink,#eee)}
-.k4src{display:block;font-size:.8rem;margin:6px 0 0;color:var(--gB);text-decoration:none;font-weight:600}
+.k4src{display:block;font-size:.8rem;margin:6px 0 0;color:var(--gB);font-weight:600}
+details.k4src{margin:8px 0 0}
+details.k4src summary{cursor:pointer;color:var(--gB);font-weight:600;list-style:none;padding:4px 0}
+details.k4src summary::-webkit-details-marker{display:none}
+details.k4src summary::after{content:"›";display:inline-block;margin-left:6px;transition:transform .15s}
+details.k4src[open] summary::after{transform:rotate(90deg)}
+.k4fonti{margin:6px 0 8px;padding:0 0 0 2px;list-style:none;display:grid;gap:10px;font-weight:400;color:var(--ink-2,#aaa);font-size:.82rem;line-height:1.45;overflow-wrap:anywhere}
+.k4fonti b{color:var(--ink,#eee)}
+.k4fl{display:flex;flex-wrap:wrap;gap:4px 14px;margin-top:3px}
+.k4fl a,.k4tutte{color:var(--gB);font-weight:600}
+.k4fl span{font-style:italic}
+.k4tutte{display:inline-block;margin-top:2px}
 .k4box{background:var(--surface,#151517);border-radius:var(--r,12px);padding:14px;margin:0 0 14px}
 .k4box h3{font:600 .76rem/1.2 var(--f-mono,monospace);text-transform:uppercase;letter-spacing:.05em;color:var(--ink-2,#aaa);margin:0 0 10px}
 .k4box p{margin:0 0 8px;line-height:1.5}
