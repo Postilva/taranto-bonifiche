@@ -125,6 +125,7 @@ dl.gl dt{margin-top:14px}dl.gl dd{font-size:10.4pt}
 .eti{display:inline-block;font:600 6.8pt/1.5 "IBM Plex Mono",monospace;text-transform:uppercase;letter-spacing:.03em;border-radius:99px;padding:0 6px 0 14px;position:relative;white-space:nowrap;vertical-align:1px}
 .eti:before{content:"";position:absolute;left:5px;top:50%;width:6px;height:6px;margin-top:-3px;border-radius:50%}
 .eti.ok{background:#e8f8ee;color:#15803d}.eti.ok:before{background:#22c55e}
+.eti.en{background:#e8f0fc;color:#1c5cab}.eti.en:before{background:#3987e5}
 .eti.di{background:#fdf6dc;color:#8a6a00}.eti.di:before{background:#eab308}
 .eti.nos{background:#f1f1f3;color:#52525b}.eti.nos:before{background:#71717a}
 .eti.nx{background:#fff;color:#71717a;box-shadow:inset 0 0 0 1px #d4d4d8}.eti.nx:before{background:none;box-shadow:inset 0 0 0 1.5px #a1a1aa}

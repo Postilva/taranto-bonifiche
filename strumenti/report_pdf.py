@@ -42,7 +42,7 @@ def refs(t):
     return [int(n) for n in re.findall(r"\[(\d+)\]", t)]
 
 # ---------- «chi lo dice»: tipo di ogni fonte (classificazione automatica nostra, dichiarata nel report) ----------
-ETI = {"A": ("ok", "atto ufficiale"), "D": ("di", "lo dice chi gestisce"), "N": ("nos", "calcolo nostro"), "X": ("nx", "non si sa")}
+ETI = {"A": ("ok", "atto ufficiale"), "E": ("en", "lo dice un ente pubblico"), "D": ("di", "lo dice chi gestisce"), "N": ("nos", "calcolo nostro"), "X": ("nx", "non si sa")}
 def eti(k):
     c, t = ETI[k]
     return f'<span class="eti {c}">{t}</span>'
@@ -54,6 +54,8 @@ ATTUATORI = r"^(Commissario|Comune)"
 ATTI = r"\b(Decret[oi]|decret[oi]|Determin\w*|determin\w*|Deliberazione|Delibera|delibera|Sentenza|sentenza|Ordinanza|ordinanza|Verbale|verbale|Conferenza di servizi|Report di validazione|Gazzetta Ufficiale|Certificato di (?:ultimazione|collaudo)|Avvio di procedimento)\b"
 RISPOSTE = r"Istanze di accesso|[Rr]ichieste di accesso|risposta alla (?:nostra )?richiesta|[Rr]iscontro|Trasmissione documentazione"
 ENTI = r"^(D\.\s?Lgs|Decreto legislativo|D\.\s?L\.|D\.P\.R|Legge|L\. n|Codice|Agenzia delle Entrate|ARPA|ISPRA|MASE|MATTM|MiTE|Ministero|Ministro|Regione|Provincia|Parlamento|Senato|Camera|Commissione parlamentare|Corte|TAR|Consiglio di Stato|Tribunale|Istituto Superiore|ISS|Prefettura|OpenCoesione|OpenCUP|ANAC|AgID|Ragioneria|CIPE|Presidenza del Consiglio|ASL|Gazzetta|INAIL|Commissione europea|Unione europea|Albo nazionale)"
+# enti pubblici che non gestiscono i lavori, quando non firmano un atto né un controllo: comunicati, notizie, pagine web, proposte
+COMUNICATI = r"[Cc]omunicat[oi]\b|\bnotizia\b|pagina (?:ufficiale|web|\*)|scheda sul sito|sito web|[Rr]iflessioni e proposte"
 def tipo_fonte(testo, tutte=None):
     t = testo.strip().lstrip("*")
     st = re.match(r"Stess[oa] (?:documento|risposta) del \[(\d+)\]", t)
@@ -63,6 +65,8 @@ def tipo_fonte(testo, tutte=None):
     senza = re.sub(r"\([^()]*\)", "", t)[:260]          # ciò che è tra parentesi non dice che tipo di documento è
     if re.match(ATTUATORI, t):
         return "A" if re.search(ATTI, senza) and not re.search(RISPOSTE, t) else "D"
+    if re.match(r"(D\.\s?Lgs|Decreto legislativo|D\.\s?L\.|D\.P\.R|Legge|L\. n)", t): return "A"   # le leggi
+    if re.match(ENTI, t, re.I) and re.search(COMUNICATI, t[:300]): return "E"
     if re.search(ATTI, senza): return "A"
     if re.match(ENTI, t, re.I): return "A"
     return "D"
@@ -73,7 +77,7 @@ def tipo_di(nums, tipi):
 def etichette(nums, tipi):
     """Tutte le etichette delle fonti di una frase: se c'è un atto e anche una dichiarazione del gestore, si vedono tutte e due."""
     k = list(dict.fromkeys(tipi.get(n, "D") for n in nums)) or ["X"]
-    return " ".join(eti(x) for x in sorted(k))
+    return " ".join(eti(x) for x in sorted(k, key="AEDNX".index))
 
 # ---------- pezzi ----------
 STATI = {"done": ("ok", "Fatto"), "part": ("half", "A metà"), "todo": ("no", "Non fatto"), "no": ("no", "Non previsto"), "na": ("no", "Non si sa")}
@@ -144,7 +148,7 @@ def report(slug):
         + (f'<sup>{"".join(f"[{n}]" for n in dict.fromkeys(refs(a + t)))}</sup>' if refs(a + t) else "") + "</span></li>"
         for q, a, t in dom) + "</ol>"
     legenda = ('<div class="leg"><b>Chi lo dice.</b> ' + eti("A") + " un decreto, una delibera, un atto protocollato o un ente di controllo (ARPA, ISPRA, Regione, Ministero) · "
-               + eti("D") + " lo scrive chi gestisce (il Commissario, il Comune, Ilva) senza un atto che lo confermi · " + eti("X")
+               + eti("E") + " un ente pubblico che non gestisce i lavori, in un comunicato, una pagina web o una proposta · " + eti("D") + " lo scrive chi gestisce (il Commissario, il Comune, Ilva) senza un atto che lo confermi · " + eti("X")
                + " nessun documento lo dice. La classificazione delle fonti è nostra (automatica, ricontrollata a mano): è nell'appendice A, accanto a ogni fonte.</div>")
 
     # 3. la linea del tempo
@@ -209,7 +213,7 @@ def report(slug):
     glossario = '<dl class="gl">' + "".join(usate) + "</dl>" + ('<ol class="fonti gfonti">' + "".join(x for x in gfonti if re.search(r"\[G\d\]", x).group(0) in gref) + "</ol>" if gref else "")
 
     metodo = (ROOT / "strumenti" / "metodo.html").read_text(encoding="utf-8").replace(
-        "</ul>", "<li><b>Chi lo dice.</b> Le etichette «atto ufficiale», «lo dice chi gestisce» e «non si sa» seguono la classificazione delle fonti dell'appendice A: è fatta in automatico dal tipo di documento e da chi lo firma, ricontrollata a mano il 17/12/2026. Gli atti formali del Commissario e dei Comuni (decreti, ordinanze, determinazioni, collaudi) sono «atto ufficiale»; le loro relazioni, i comunicati e le risposte alle nostre richieste sono «lo dice chi gestisce». Nel dubbio vale il testo della fonte.</li></ul>")
+        "</ul>", "<li><b>Chi lo dice.</b> Le etichette «atto ufficiale», «lo dice un ente pubblico», «lo dice chi gestisce» e «non si sa» seguono la classificazione delle fonti dell'appendice A: è fatta in automatico dal tipo di documento e da chi lo firma, ricontrollata a mano il 17/12/2026. Comunicati, pagine web e proposte di enti pubblici che non gestiscono i lavori (Regione, Ministeri, ARPA) sono «lo dice un ente pubblico». Gli atti formali del Commissario e dei Comuni (decreti, ordinanze, determinazioni, collaudi) sono «atto ufficiale»; le loro relazioni, i comunicati e le risposte alle nostre richieste sono «lo dice chi gestisce». Nel dubbio vale il testo della fonte.</li></ul>")
 
     # sezioni in più della scheda tecnica (approfondimenti)
     base = {"A che punto è", "Che posto è", "Perché è inquinata", "Fonti", "Date principali", "Cosa è stato fatto", "Cosa non sappiamo",
