@@ -47,13 +47,23 @@ def eti(k):
     c, t = ETI[k]
     return f'<span class="eti {c}">{t}</span>'
 
-GESTORI = r"^(Ilva|Acciaierie d.Italia|ArcelorMittal|AdI)"
-ATTI = r"\b(Decreto|decreto|Determina|determina|Deliberazione|Delibera|delibera|Sentenza|sentenza|Ordinanza|ordinanza|Verbale|verbale|Conferenza di servizi|Report di validazione|Gazzetta Ufficiale|Istanze di accesso|risposta alla richiesta)\b"
-ENTI = r"^(D\.\s?Lgs|D\.\s?L\.|D\.P\.R|Legge|L\. n|Codice|Agenzia delle Entrate|ARPA|ISPRA|MASE|MATTM|Ministero|Regione|Provincia|Parlamento|Senato|Camera|Corte|TAR|Consiglio di Stato|Tribunale|Istituto Superiore|ISS|Prefettura|OpenCoesione|Presidenza del Consiglio|ASL|Gazzetta|INAIL|Commissione europea|Unione europea)"
-def tipo_fonte(testo):
-    t = testo.strip()
+GESTORI = r"^(Ilva|ILVA|Acciaierie d.Italia|ArcelorMittal|AdI|Commissari Ilva|Commissari straordinari di ILVA|Direttore dei lavori per Ilva|Sviluppo Italia|INGEO|AmbienteSC|AV Sanification)"
+# chi fa i lavori e ne scrive lo stato: il Commissario per la bonifica e i Comuni. I loro atti formali (decreti, ordinanze,
+# determinazioni, collaudi) sono «atto ufficiale»; relazioni, comunicati, pagine web e risposte alle nostre richieste no.
+ATTUATORI = r"^(Commissario|Comune)"
+ATTI = r"\b(Decret[oi]|decret[oi]|Determin\w*|determin\w*|Deliberazione|Delibera|delibera|Sentenza|sentenza|Ordinanza|ordinanza|Verbale|verbale|Conferenza di servizi|Report di validazione|Gazzetta Ufficiale|Certificato di (?:ultimazione|collaudo)|Avvio di procedimento)\b"
+RISPOSTE = r"Istanze di accesso|[Rr]ichieste di accesso|risposta alla (?:nostra )?richiesta|[Rr]iscontro|Trasmissione documentazione"
+ENTI = r"^(D\.\s?Lgs|Decreto legislativo|D\.\s?L\.|D\.P\.R|Legge|L\. n|Codice|Agenzia delle Entrate|ARPA|ISPRA|MASE|MATTM|MiTE|Ministero|Ministro|Regione|Provincia|Parlamento|Senato|Camera|Commissione parlamentare|Corte|TAR|Consiglio di Stato|Tribunale|Istituto Superiore|ISS|Prefettura|OpenCoesione|OpenCUP|ANAC|AgID|Ragioneria|CIPE|Presidenza del Consiglio|ASL|Gazzetta|INAIL|Commissione europea|Unione europea|Albo nazionale)"
+def tipo_fonte(testo, tutte=None):
+    t = testo.strip().lstrip("*")
+    st = re.match(r"Stess[oa] (?:documento|risposta) del \[(\d+)\]", t)
+    if st and tutte and st.group(1) in tutte:            # «Stesso documento del [2]»: vale l'etichetta del [2]
+        return tipo_fonte(tutte[st.group(1)], tutte)
     if re.match(GESTORI, t): return "D"
-    if re.search(ATTI, t[:260]): return "A"
+    senza = re.sub(r"\([^()]*\)", "", t)[:260]          # ciò che è tra parentesi non dice che tipo di documento è
+    if re.match(ATTUATORI, t):
+        return "A" if re.search(ATTI, senza) and not re.search(RISPOSTE, t) else "D"
+    if re.search(ATTI, senza): return "A"
     if re.match(ENTI, t, re.I): return "A"
     return "D"
 
@@ -99,7 +109,8 @@ def report(slug):
     # fonti e tipo
     fonti_txt = S.get("Fonti", "")
     fonti = re.findall(r"^\[(\d+)\]\s*(.+?)(?=^\[\d+\]|\Z)", fonti_txt, re.M | re.S)
-    tipi = {int(n): tipo_fonte(t) for n, t in fonti}
+    tutte = dict(fonti)
+    tipi = {int(n): tipo_fonte(t, tutte) for n, t in fonti}
     FON = PT.fonti_tecniche(slug)   # testo e link come sul sito: originale e nostra copia
     def li_fonte(n, t):
         f = FON.get(int(n))
@@ -134,7 +145,7 @@ def report(slug):
         for q, a, t in dom) + "</ol>"
     legenda = ('<div class="leg"><b>Chi lo dice.</b> ' + eti("A") + " un decreto, una delibera, un atto protocollato o un ente di controllo (ARPA, ISPRA, Regione, Ministero) · "
                + eti("D") + " lo scrive chi gestisce (il Commissario, il Comune, Ilva) senza un atto che lo confermi · " + eti("X")
-               + " nessun documento lo dice. La classificazione delle fonti è nostra e automatica: è nell'appendice A, accanto a ogni fonte.</div>")
+               + " nessun documento lo dice. La classificazione delle fonti è nostra (automatica, ricontrollata a mano): è nell'appendice A, accanto a ogni fonte.</div>")
 
     # 3. la linea del tempo
     rail = '<div class="rail">' + "".join(
@@ -198,7 +209,7 @@ def report(slug):
     glossario = '<dl class="gl">' + "".join(usate) + "</dl>" + ('<ol class="fonti gfonti">' + "".join(x for x in gfonti if re.search(r"\[G\d\]", x).group(0) in gref) + "</ol>" if gref else "")
 
     metodo = (ROOT / "strumenti" / "metodo.html").read_text(encoding="utf-8").replace(
-        "</ul>", "<li><b>Chi lo dice.</b> Le etichette «atto ufficiale», «lo dice chi gestisce» e «non si sa» seguono la classificazione delle fonti dell'appendice A: è fatta in automatico dal tipo di documento e da chi lo firma, e può sbagliare. Nel dubbio vale il testo della fonte.</li></ul>")
+        "</ul>", "<li><b>Chi lo dice.</b> Le etichette «atto ufficiale», «lo dice chi gestisce» e «non si sa» seguono la classificazione delle fonti dell'appendice A: è fatta in automatico dal tipo di documento e da chi lo firma, ricontrollata a mano il 17/12/2026. Gli atti formali del Commissario e dei Comuni (decreti, ordinanze, determinazioni, collaudi) sono «atto ufficiale»; le loro relazioni, i comunicati e le risposte alle nostre richieste sono «lo dice chi gestisce». Nel dubbio vale il testo della fonte.</li></ul>")
 
     # sezioni in più della scheda tecnica (approfondimenti)
     base = {"A che punto è", "Che posto è", "Perché è inquinata", "Fonti", "Date principali", "Cosa è stato fatto", "Cosa non sappiamo",
