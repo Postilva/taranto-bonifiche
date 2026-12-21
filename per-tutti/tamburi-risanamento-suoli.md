@@ -9,7 +9,7 @@
 
 ## Quattro domande
 - **È inquinata?** [a metà] **Sotto i primi 30 cm, sì.** · Il certificato vale solo per lo strato di superficie: per ARPA in SP4 c'è un rischio fino a un metro. L'anagrafe di ARPA (2026) dà ancora SP1, SP2 e SP3 «contaminati». [10][22][25]
-- **È stata bonificata?** [a metà] **Solo i primi 30 cm delle aree verdi pubbliche.** · La Provincia l'ha certificato per SP1, SP2 e SP3 (2019) e per SP4 (2020): abbiamo visto i certificati. In SP4 alcune aree del progetto non sono state fatte. Le aree private e la falda no. [22][24][25]
+- **È stata bonificata?** [no] **No.** · Sono stati tolti solo i primi 30 cm di terra nelle aree verdi pubbliche. La Provincia l'ha certificato per SP1, SP2 e SP3 (2019) e per SP4 (2020), e abbiamo visto i certificati: ma valgono solo per quello strato. Sotto, nella falda e nelle aree private, niente; in SP4 alcune aree del progetto non sono state fatte. [22][24][25]
 - **Chi deve farlo?** [neutro] **Il Comune di Taranto,** · per le aree pubbliche. Per le aree private di SP2 non è indicato nessuno. [1]
 - **Quando?** [non si sa] **Non si sa.** · Per le aree private di SP2 non è indicato nessuno: sono «in fase di accertamento» dal 2005. [1][10]
 
