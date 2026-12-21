@@ -1,5 +1,5 @@
 # Il terreno sotto la fabbrica
-*Per tutti · scheda C1 (`interventi/acciaierie-italia-suoli.md`) · aggiornata all'11 novembre 2026*
+*Per tutti · scheda C1 (`interventi/acciaierie-italia-suoli.md`) · aggiornata al 21 dicembre 2026*
 
 - **Nome ufficiale:** Suoli dello stabilimento di Acciaierie d'Italia
 - **Numero grande:** 3 anni · senza un documento nuovo · dal 24 ottobre 2023 · conta dal 2023-10-24 [5][13]
@@ -25,7 +25,7 @@
 - dopo · [fermo] Più niente. [13]
 
 ## I soldi
-Quanto costerà la bonifica **non si sa**: senza analisi finite non si può calcolare. [16]
+Quanto costerà la bonifica **non si sa**: senza analisi finite non si può calcolare. [16] Dal 2024 la Provincia trattiene un **deposito di 21,6 milioni €** versato dall'azienda come garanzia, che però non serve a pagare la bonifica. [26][27]
 
 ## Ultima novità
-29/10 · La Provincia ha trovato i documenti sulla garanzia. [17]
+25/11 · La Provincia ci ha dato gli atti sulla garanzia: un deposito di 21,6 milioni € del 2024. [27][28]

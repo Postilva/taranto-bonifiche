@@ -100,49 +100,55 @@ Fonte principale: l'[archivio dei procedimenti del Ministero dell'Ambiente](http
 | C33 | Ex SOICO (porto): Cantieri di Puglia | Piano delle analisi approvato (decreto 171/2024), risultati validati da ARPA nel 2026. | 4348 | ⬜ |
 | C34 | Marina Militare: Arsenale | Nessun atto nell'archivio online. Nel 2026 l'Arsenale ha avviato una gara per analisi, bonifica e smaltimento dei rifiuti stoccati nelle sue aree (n. 6306/26). ⚠ Da cercare. | — | ⬜ |
 
-**Esclusi** (non sono bonifiche): 5 codici dell'archivio riguardano solo la "valutazione delle interferenze", cioè il controllo che i lavori edilizi dentro il SIN non disturbino le bonifiche: RFI (3057), Snam (4498), Gracocem (3090), Adl Energia (3052), Acquedotto Pugliese (4444). Il codice "446" in un documento è un errore di battitura per 4446 (C12).
+**Esclusi** (non sono bonifiche): 5 codici dell'archivio riguardano solo la "valutazione delle interferenze", cioè il controllo che i lavori edilizi dentro il SIN non disturbino le bonifiche: RFI (3057), Snam (4498: per ARPA però, nel 2026, è anche un procedimento di bonifica fuori dal SIN, vedi D37), Gracocem (3090), Adl Energia (3052), Acquedotto Pugliese (4444). Il codice "446" in un documento è un errore di battitura per 4446 (C12).
 
 ---
 
 ## D. Fuori dal SIN: siti dell'anagrafe regionale (Taranto e Statte)
 
-Fonte: Anagrafe dei siti da bonificare della Regione Puglia, Allegato 1 alla delibera di Giunta del 2020 (dati ad aprile 2020), copia in `fonti/2020-06_regione-puglia_dgr-988-2020-anagrafe-siti-da-bonificare.pdf`. L'anagrafe non comprende i siti del SIN (lì decide il Ministero): questi sono siti dove decidono Regione, Provincia e Comune. È l'ultima versione pubblicata come delibera; ARPA la aggiorna ogni anno, ma l'elenco aggiornato non è pubblico. ⚠ Lo stato è quello del 2020. Già nelle nostre schede: Collinette ecologiche (A15, n. 149 della tabella 2.2), aree verdi delle scuole del Tamburi (B2, comprensorio di via Deledda, n. 65 della tabella 3.2), Cimitero San Brunone (B8, n. 145 della tabella 4). Colonna "Pag.": tabella e numero di riga dell'anagrafe.
+Fonti: Anagrafe dei siti da bonificare della Regione Puglia, Allegato 1 alla delibera di Giunta n. 988 del 2020 (dati ad aprile 2020), copia in `fonti/2020-06_regione-puglia_dgr-988-2020-anagrafe-siti-da-bonificare.pdf`; **estratto dell'anagrafe aggiornato da ARPA Puglia al «31 settembre 2026»** per i Comuni di Taranto e Statte, mandato con la nota prot. 69451 del 2 novembre 2026 in risposta a una nostra richiesta, copia in `fonti/2026-11_arpa-puglia_anagrafe-siti-taranto-statte_lettera-prot-69451.pdf` e `…_allegato-1.csv` (elenco dei siti). L'anagrafe non comprende i siti del SIN (lì decide il Ministero): questi sono siti dove decidono Regione, Provincia e Comune. Lo stato e la fase sono quelli di ARPA 2026 (colonne «stato contaminazione» e «stato procedimento»); tra parentesi lo stato del 2020 quando è cambiato. Confronto completo 2020–2026 nel repository dell'associazione (`tavoli/T1-osservatorio-bonifiche/anagrafe/`, 4 dicembre 2026). Già nelle nostre schede: Collinette ecologiche (A15, TA049), aree verdi delle scuole del Tamburi (B2, TA064), Cimitero San Brunone (B8, TA063), campo sportivo dei Tamburi (B9, TA088), Gravina di Leucaspide tratto Nord (citata in A1, TA102). Colonna «Pag.»: tabella e numero di riga dell'anagrafe 2020, poi codice ARPA 2026.
 
 ### Quartieri e Comuni
 
-| # | Intervento | Cosa risulta (2020) | Pag. | Scheda |
+| # | Intervento | Cosa risulta (ARPA 2026) | Pag. | Scheda |
 |---|---|---|---|---|
-| D7 | Quartiere Salinella: PCB nello strato superficiale del suolo (Comune di Taranto) | Potenzialmente contaminato: piano delle analisi trasmesso (2017), 24.323 m². | T2.2 n. 144 | ⬜ |
-| D9 | Statte: ex discarica comunale "San Giovanni" | Sito contaminato: approvati messa in sicurezza permanente e piano di monitoraggio. | T4 n. 136 | ⬜ |
-| D10 | Statte: ex discarica comunale "Santa Teresa" | Sito contaminato: approvati messa in sicurezza permanente e piano di monitoraggio. | T4 n. 138 | ⬜ |
-| D11 | Statte: discarica abusiva "Ninco Nanco" (rifiuti interrati) | Sito contaminato: approvati messa in sicurezza permanente e piano di monitoraggio. | T4 n. 139 | ⬜ |
-| D12 | Statte: ex stabilimento Matra, lotto est (Comune di Statte) | ✔ Certificazione di avvenuta bonifica (rifiuti pericolosi con PCB). | T1 n. 11 | ⬜ |
-| D13 | Statte: ex stabilimento Matra, lotto ovest (Comune di Taranto) | ✔ Certificazione di avvenuta bonifica. | T1 n. 12 | ⬜ |
-| D14 | Taranto: discarica "Palombara" (Vergine) | Potenzialmente contaminato: probabile perdita di percolato in falda (2016), 335.826 m². | T2.2 n. 146 | ⬜ |
-| D15 | Taranto: ex centro di stoccaggio rifiuti Euro Ecology Service (SP 49) | Potenzialmente contaminato: rifiuti abbandonati dopo il fallimento; piano delle analisi approvato. | T2.2 n. 138 | ⬜ |
+| D7 | Quartiere Salinella: PCB nello strato superficiale del suolo (Comune di Taranto) | Potenzialmente contaminato: piano delle analisi approvato (nel 2020 solo trasmesso, 2017), 24.323 m². | T2.2 n. 144 · TA041 | ⬜ |
+| D9 | Statte: ex discarica comunale "San Giovanni" | **Messo in sicurezza** (approvazione comunale; nel 2020 contaminato), 45.489 m². | T4 n. 136 · TA085 | ⬜ |
+| D10 | Statte: ex discarica comunale "Santa Teresa" | **Messo in sicurezza** (approvazione comunale; nel 2020 contaminato). | T4 n. 138 · TA086 | ⬜ |
+| D11 | Statte: discarica abusiva "Ninco Nanco" (rifiuti interrati) | **In accertamento**, data 27/10/2017 (nel 2020 contaminato, con messa in sicurezza permanente approvata): un passo indietro che ARPA non spiega. | T4 n. 139 · TA038 | ⬜ |
+| D12 | Statte: ex stabilimento Matra, lotto est (Comune di Statte) | ✔ Certificazione di avvenuta bonifica (rifiuti pericolosi con PCB). | T1 n. 11 · TA036 | ⬜ |
+| D13 | Statte: ex stabilimento Matra, lotto ovest (Comune di Taranto) | ✔ Certificazione di avvenuta bonifica. | T1 n. 12 · TA039 | ⬜ |
+| D14 | Taranto: discarica "Palombara" (Vergine) | Potenzialmente contaminato: probabile perdita di percolato in falda (2016); misure d'emergenza e indagini preliminari trasmesse; soggetto oggi LUTUM Srl. 335.825 m². | T2.2 n. 146 · TA074 | ⬜ |
+| D15 | Taranto: ex centro di stoccaggio rifiuti Euro Ecology Service (SP 49) | Potenzialmente contaminato: rifiuti abbandonati dopo il fallimento; risultati delle analisi trasmessi. Le coordinate del 2020 erano sbagliate (circa 100 km da Taranto): vale quella di ARPA 2026. | T2.2 n. 138 · TA057 | ⬜ |
+| D32 | Statte: cava e impianto di recupero inerti CMA srl, contrada Santa Teresa (rifiuti abbandonati, 2017) | **Nuovo dopo il 2020.** In accertamento: misure d'emergenza e indagini preliminari trasmesse. Senza coordinate né superficie. | TA080 | ⬜ |
 
-### Forze armate
+### Forze armate e Demanio
 
-| # | Intervento | Cosa risulta (2020) | Pag. | Scheda |
+| # | Intervento | Cosa risulta (ARPA 2026) | Pag. | Scheda |
 |---|---|---|---|---|
-| D18 | Marina: Arsenale, zona Gittata, aree esterne e vicine all'ex area IP | Potenzialmente contaminato: piano delle analisi approvato (2016), 54.994 m². | T2.2 n. 142 | ⬜ |
-| D19 | Marina: Arsenale, zona Gittata, vasca di stoccaggio dei fanghi di dragaggio | Sito contaminato: progetto di bonifica trasmesso (2009). | T4 n. 149 | ⬜ |
-| D20 | Marina: Arsenale, ex area IP (via del Pizzone) | Sito contaminato: messa in sicurezza permanente trasmessa (2005), 35.814 m². | T4 n. 150 | ⬜ |
-| D21 | Marina: Scuola sottufficiali, San Vito (perdita di carburante, 2010) | Potenzialmente contaminato: risultati delle analisi trasmessi, 311.590 m². | T2.2 n. 145 | ⬜ |
-| D22 | Marina: Scuola sottufficiali, San Vito (centrale termica, 2018) | Potenzialmente contaminato: misure d'emergenza e indagini preliminari. | T2.2 n. 148 | ⬜ |
-| D23 | Marina: ex campo militare "Cimino – Manganecchia" (Fondazione CEM) | Fase di accertamento (2011), 5.827 m². | T2.1 n. 21 | ⬜ |
-| D24 | Aeronautica: ex 65° Deposito territoriale (SS 7) | Potenzialmente contaminato (2019): misure d'emergenza e indagini preliminari. | T2.2 n. 150 | ⬜ |
+| D18 | Marina: Arsenale, zona Gittata, aree esterne e vicine all'ex area IP | **Contaminato**: risultati delle analisi e analisi di rischio approvati (nel 2020 potenzialmente contaminato, 54.994 m²); 106.295 m². | T2.2 n. 142 · TA043 | ⬜ |
+| D19 | Marina: Arsenale, zona Gittata, vasca di stoccaggio dei fanghi di dragaggio | Contaminato: progetto di bonifica trasmesso. | T4 n. 149 · TA061 | ⬜ |
+| D20 | Marina: Arsenale, ex area IP (via del Pizzone) | Contaminato: messa in sicurezza permanente e monitoraggio approvati (nel 2020 solo trasmessi, 2005); 34.269 m². | T4 n. 150 · TA055 | ⬜ |
+| D21 | Marina: Scuola sottufficiali, San Vito, edifici 52 e 53 (perdita di carburante, 2018) | Potenzialmente contaminato: risultati delle analisi trasmessi; 2.338 m² (nel 2020 311.590 m²). | T2.2 n. 145 · TA068 | ⬜ |
+| D22 | Marina: Scuola sottufficiali, San Vito (centrale termica) | Potenzialmente contaminato. Senza coordinate né superficie. | T2.2 n. 148 · TA048 | ⬜ |
+| D23 | Ex campo militare "Cimino – Manganecchia" | In accertamento (2011), 5.827 m²; soggetto oggi «Demanio Comune di Taranto» (nel 2020 la Marina). | T2.1 n. 21 · TA060 | ⬜ |
+| D24 | Aeronautica: ex 65° Deposito territoriale (SS 7) | **Non contaminato dopo le misure d'emergenza** (nel 2020 potenzialmente contaminato); 335.802 m². | T2.2 n. 150 · TA044 | ⬜ |
+| D33 | Marina: poligono dell'ex Batteria Rota di San Vito (2023) | **Nuovo dopo il 2020.** Rischio accettabile, con monitoraggio permanente (art. 241-bis del d.lgs. 152/2006); 50.608 m². | TA082 | ⬜ |
+| D34 | Agenzia del Demanio: ex compendio ANCIFAP, foglio 145 particella 876 (2025) | **Nuovo dopo il 2020.** Potenzialmente contaminato: indagini preliminari trasmesse; 60.920 m². | TA095 | ⬜ |
+| D35 | Centro nautico nell'ex Stazione Torpediniere (Giochi del Mediterraneo, 2026) | **Nuovo dopo il 2020.** Non contaminato dopo le misure d'emergenza (autocertificazione). Nell'estratto la coordinata Nord è sbagliata e la superficie è «16» m². | TA099 | ⬜ |
 
 ### Aziende
 
-| # | Intervento | Cosa risulta (2020) | Pag. | Scheda |
+| # | Intervento | Cosa risulta (ARPA 2026) | Pag. | Scheda |
 |---|---|---|---|---|
-| D25 | Ex Fonderie (Ikona Italia), via Appia km 641 | Potenzialmente contaminato: rifiuti interrati (2012), 38.266 m². | T2.2 n. 147 | ⬜ |
-| D26 | Centro recupero rottami LA.MA.R., via Capasino | Potenzialmente contaminato: idrocarburi e metalli; piano delle analisi approvato. | T2.2 n. 141 | ⬜ |
-| D27 | Ex stabilimento oleario Costa (CAL.ME Cementi), via Metaponto | Non contaminato dopo le misure d'emergenza (amianto e rifiuti pericolosi). | T3.1 n. 98 | ⬜ |
-| D28 | Statte: stabilimento Ecologica Tarantina | Non contaminato dopo le misure d'emergenza (rifiuti con amianto). | T3.1 n. 94 | ⬜ |
-| D29 | Statte: ex stabilimento Magneti Sud (CMI Sud) | Non contaminato dopo le misure d'emergenza (cisterne con PCB). | T3.1 n. 95 | ⬜ |
-| D30 | Distributori di carburante (10) | Contaminati: Q8 SS7 km 2+500 (lavori di bonifica avviati), ESSO 8003 SS7 Appia. Potenzialmente contaminati o in accertamento: ENI 9463 via Galeso, TotalErg via Cugini, ESSO 8050 via C. Battisti. Chiusi (non contaminati o rischio accettabile): AGIP 19428 C.da Lama, Q8 8746 via Ancona, Eni 54269 superstrada per Grottaglie, ESSO 8001 via Porto Mercantile, ESSO 1219 SS7. | vari | ⬜ |
-| D31 | Sversamenti da incidenti stradali (3) | Statte, SS7: C.A.P.P. (potenzialmente contaminato) e S.A.C.A.L.B. (contaminato, progetto di bonifica trasmesso); Taranto, SS7 km 638: DESOMIT (potenzialmente contaminato). | vari | ⬜ |
+| D25 | Ex Fonderie (Ikona Italia), via Appia km 641 | Potenzialmente contaminato: rifiuti interrati (2012), 38.266 m². | T2.2 n. 147 · TA040 | ⬜ |
+| D26 | Centro recupero rottami LA.MA.R., via Capasino | **Rischio accettabile**: procedimento chiuso, con monitoraggio (nel 2020 potenzialmente contaminato). | T2.2 n. 141 · TA059 | ⬜ |
+| D27 | Ex stabilimento oleario Costa (CAL.ME Cementi), via Metaponto | **Potenzialmente contaminato**: analisi di rischio trasmessa (nel 2020 non contaminato dopo le misure d'emergenza). | T3.1 n. 98 · TA056 | ⬜ |
+| D28 | Statte: stabilimento Ecologica Tarantina | **Potenzialmente contaminato** (nel 2020 non contaminato dopo le misure d'emergenza). | T3.1 n. 94 · TA034 | ⬜ |
+| D29 | Statte: ex stabilimento Magneti Sud (CMI Sud) | Non contaminato dopo le misure d'emergenza (cisterne con PCB). | T3.1 n. 95 · TA030 | ⬜ |
+| D30 | Distributori di carburante (11) | Contaminati: Q8 8747 SS7 ter km 2+500 (lavori di bonifica avviati), ESSO 8003 SS7 Appia (monitoraggio dopo l'intervento). Potenzialmente contaminati o in accertamento: ENI 9463 via Galeso. Chiusi (non contaminati o rischio accettabile): AGIP 9485 viale Magna Grecia 344 (mancava nel nostro elenco), AGIP 19428 C.da Lama, Q8 8746 via Ancona, Eni 54269 superstrada per Grottaglie, ESSO 8001 via Porto Mercantile, ESSO 1219 SS7, e dal 2020 anche **TotalErg via Cugini** ed **ESSO 8050 via C. Battisti** (prima potenzialmente contaminati). | vari | ⬜ |
+| D31 | Sversamenti da incidenti stradali (3) | Statte, SS7: C.A.P.P. (potenzialmente contaminato, piano trasmesso) e S.A.C.A.L.B. (contaminato, progetto di bonifica approvato). Taranto, SS7 km 638: DESOMIT, potenzialmente contaminato nel 2020, **non c'è più nell'estratto ARPA 2026** (chiuso o passato a Massafra: non si sa). | vari | ⬜ |
+| D36 | E-distribuzione, contrada Carrino: perdita d'olio da un apparecchio della rete elettrica (2026) | **Nuovo dopo il 2020.** In accertamento. Senza coordinate né superficie. | TA100 | ⬜ |
+| D37 | SNAM, progetto «IPCEI Hy2Infra H2 Valley Puglia» (2025) | **Nuovo dopo il 2020.** Potenzialmente contaminato (contaminazione storica, comunicata il 7/4/2025). Per il Ministero, nel SIN, è solo una valutazione delle interferenze (codice 4498, vedi sopra); per ARPA è un procedimento di bonifica. Senza coordinate né superficie. | TA092 | ⬜ |
 
 ---

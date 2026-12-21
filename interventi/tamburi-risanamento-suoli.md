@@ -1,5 +1,5 @@
 # D1 + D2 + D3 + D4 + D5 – Quartiere Tamburi: risanamento dei suoli (sottoperimetri SP1–SP4)
-*Stato scheda: approvata — aggiornata al 15 dicembre 2026*
+*Stato scheda: approvata — aggiornata al 21 dicembre 2026*
 
 ## A che punto è
 ### Finora
@@ -18,7 +18,8 @@ Il quartiere Tamburi, il quartiere di Taranto attaccato allo stabilimento [4]. L
 La Regione indica come causa, per tutte le aree, la "deposizione inquinanti su suolo", cioè sostanze ricadute dall'aria sul terreno [1]. Per la Commissione parlamentare sui rifiuti il Tamburi è la parte della città "più esposta alle ricadute dei fumi dell'ILVA", e le polveri dello stabilimento hanno reso necessarie le ordinanze del Sindaco sui giardini delle scuole e poi le bonifiche [4]. Nelle aree di SP1, SP2 e SP3 l'analisi di rischio ha trovato un rischio per la salute da PCB, tallio e piombo nel terreno superficiale; in SP4 da benzo(a)pirene e PCB, insieme ad antimonio, berillio, piombo, diossine e altri idrocarburi oltre i limiti [23][25]. ARPA lega il rischio che i terreni si inquinino di nuovo alla «vicinanza degli impianti industriali» [23][25].
 
 ## Divieti e avvisi
-- [non si sa] **Aree del quartiere chiuse per motivi sanitari.** Nel 2013 la Regione riferisce che il Comune si è impegnato a mandare i progetti di bonifica delle aree dei Tamburi "il cui accesso era interdetto per motivi sanitari da ordinanze sindacali" [5]. Anche la Commissione parlamentare sui rifiuti parla di ordinanze del Sindaco sui giardini delle scuole del quartiere [4]. Non sappiamo quali ordinanze, per quali aree, né se valgano ancora.
+- [non si sa] **Aree verdi del quartiere chiuse fino alla fine della bonifica (ordinanza n. 45 del 23 giugno 2010).** Secondo ARPA, con l'ordinanza contingibile e urgente n. 45 del 23 giugno 2010 il Sindaco di Taranto vietava, fino alla fine dei lavori di bonifica previsti dal progetto approvato, l'accesso alle aree verdi non pavimentate del quartiere Tamburi comprese nel perimetro allegato [25]. Nel 2013 la Regione parla ancora di aree "il cui accesso era interdetto per motivi sanitari da ordinanze sindacali" [5], e la Commissione parlamentare sui rifiuti di ordinanze sui giardini delle scuole del quartiere [4]. Non abbiamo visto il testo né il perimetro, e non sappiamo se e quando l'ordinanza sia stata revocata dopo le certificazioni del 2019 e del 2020.
+- [non si sa] **Permesso del Comune prima di muovere la terra nelle aree verdi (ordinanza n. 44 del 23 giugno 2010).** Con l'ordinanza n. 44 dello stesso giorno il Sindaco ordinava di chiedere l'autorizzazione agli uffici comunali prima di ogni lavoro che muovesse il terreno nelle aree verdi non pavimentate dello stesso perimetro [25]. Non sappiamo se valga ancora.
 
 ## Chi se ne occupa
 - Il **Comune di Taranto** è il soggetto del procedimento per le aree pubbliche (SP1–SP4) e ha chiesto le certificazioni [1].
@@ -86,7 +87,19 @@ Per ogni area la Regione indica il punto centrale ("centroide del poligono"), ne
 | Data | Cosa succede | Fonte |
 |---|---|---|
 | 2005 | Inizio dei procedimenti; comunicazione di potenziale contaminazione per le aree private di SP2 | [1] |
+| 11 gennaio 2010 | Approvato il piano delle analisi di SP4 | [25] |
+| 31 maggio 2010 | Approvato il piano delle analisi di SP1, SP2 (aree pubbliche) e SP3 | [23] |
+| 23 giugno 2010 | Ordinanze del Sindaco n. 44 e 45: vietato l'accesso alle aree verdi non pavimentate del quartiere fino alla fine della bonifica | [25] |
+| 24 giugno 2010 | La Regione approva l'analisi di rischio e il progetto di bonifica di SP4 (determina 96) | [25] |
+| 28 ottobre 2010 | La Regione revoca la determina 96: per ARPA e l'Istituto superiore di sanità il rischio era sovrastimato | [25] |
+| 15 novembre 2011 | Approvata la nuova analisi di rischio di SP4; servono analisi integrative del terreno superficiale | [25] |
+| 14 febbraio 2012 | ARPA valida le analisi di SP1, SP2 (aree pubbliche) e SP3 | [23] |
+| 11 settembre 2012 | ARPA valida le analisi integrative di SP4 per i metalli, non per il benzo(a)pirene | [25] |
+| 16 ottobre 2012 | La Regione approva l'analisi di rischio e il monitoraggio della falda di SP1–SP3 (determina 93) | [23] |
 | aprile 2013 | Il Comune si impegna a mandare i progetti di bonifica delle aree chiuse dalle ordinanze | [5] |
+| 11 giugno 2013 | La Regione approva il progetto di bonifica dei suoli di SP4 (determina 101) | [25] |
+| 18 settembre 2013 | La Regione approva il progetto di bonifica dei suoli di SP1–SP3 (determina 157) | [23] |
+| 25 settembre 2013 – 12 maggio 2017 | Controlli della falda di SP1–SP3 previsti dall'analisi di rischio | [23] |
 | 17 aprile 2014 | Convenzione del "Piano città" tra Ministero delle Infrastrutture e Comune | [15] |
 | 12 dicembre 2016 | Contratto dei lavori di bonifica dei suoli dei sottoprogetti 1–3 | [12] |
 | 30 novembre 2017 | Conto finale dei lavori | [12] |
@@ -168,7 +181,7 @@ Per ogni area la Regione indica il punto centrale ("centroide del poligono"), ne
 7. [altra] **La collinetta del foglio 200 è stata tolta?** Il piano è approvato dal 14 giugno 2022 [19]; non abbiamo trovato notizie dei lavori.
 8. [fonti] **Aree private o terreno del Comune, 1.750 o 3.490 m²?** La Regione mette le determine 226 e 111 tra gli atti delle aree private di SP2 [16], ma la 226 dice che l'area è di proprietà del Comune [18]. La collinetta misura circa 1.750 m² nella determina del 2018 e circa 3.490 m² in quella del 2022 [18][19].
 9. [fonti] **Che cosa comprende ciascun «sottoprogetto»?** Alla nostra richiesta sulle certificazioni di SP1–SP4 la Provincia ha risposto con gli atti delle «aree dei sottoprogetti» 1, 2, 3 e 4 [21][22][24]: le sigle corrispondono. Non sappiamo però quali strade comprenda ciascuno. Nel programma del Comune il sottoprogetto 4 è la riqualificazione urbana [7], mentre per la Regione SP4 è un'area di suolo bonificata [1]. Nella relazione del Ministero delle Infrastrutture sul 2018 il «Sottoprogetto 1» è la «Foresta urbana» della zona nord [13]. Non verificato.
-10. [altra] **Quali ordinanze hanno chiuso le aree del quartiere, e valgono ancora?** La Regione nel 2013 parla di aree con accesso «interdetto per motivi sanitari da ordinanze sindacali» [5], ma nessuna fonte ufficiale trovata dà numeri, date o aree. Un giornale cita un'ordinanza n. 45 del 23 giugno 2010 sulle aree verdi del quartiere, che non abbiamo trovato negli atti del Comune.
+10. [altra] **Le ordinanze n. 44 e 45 del 2010 valgono ancora, e su quali aree?** ARPA cita le due ordinanze del 23 giugno 2010 sulle aree verdi non pavimentate del quartiere [25] (vedi Divieti e avvisi), ma non abbiamo visto né il testo né il perimetro allegato, che non si trovano negli atti online del Comune. Non sappiamo se siano state revocate dopo le certificazioni della Provincia [22][24].
 11. [fonti] **SP4 è bonificato, ma dentro c'è un campo contaminato?** Nell'anagrafe aggiornata da ARPA SP4 resta «sito bonificato», e dal 2024 c'è un sito a parte, il campo sportivo del foglio 203, particella 502, «contaminato» [10]: è il campo «Atleti Azzurri d'Italia» (scheda B9). Nessuna fonte spiega se il campo fosse dentro l'area certificata nel 2020, né perché SP4 sia passato da 808.572 a 778.119 m² [1][10]. Non verificato.
 12. [altra] **Quale parte di SP2 è stata bonificata?** La relazione di ARPA parla delle aree «dei Sottoprogetti 1, 2 (parte), 3» [23], la certificazione della Provincia dei «sottoprogetti 1, 2, 3» [22]. Probabilmente è la parte pubblica (D2) e non le aree private (D3), ma nessun documento lo dice. Non verificato.
 

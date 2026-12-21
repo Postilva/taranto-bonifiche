@@ -1,5 +1,5 @@
 # La terra del quartiere Tamburi
-*Per tutti · schede D1, D2, D3, D4, D5 (`interventi/tamburi-risanamento-suoli.md`) · aggiornata al 15 dicembre 2026*
+*Per tutti · schede D1, D2, D3, D4, D5 (`interventi/tamburi-risanamento-suoli.md`) · aggiornata al 21 dicembre 2026*
 
 - **Nome ufficiale:** Quartiere Tamburi: risanamento dei suoli (sottoperimetri SP1–SP4)
 - **Numero grande:** 30 cm · di terra tolta e certificata · nelle aree verdi pubbliche; sotto, e nella falda, no [22][24][25]
@@ -15,7 +15,7 @@
 
 ## Riquadri
 - **I lavori** · Nel 2016–2017 il Comune ha fatto lavori sulla terra di tre zone (i «sottoprogetti» 1, 2 e 3). Lo Stato li ha pagati: **1,5 milioni**. · È stata tolta terra con PCB, tallio e piombo, sostituita con terra pulita. [11][12][14][23]
-- **Per chi ci va** · Nel 2013 alcune aree del quartiere erano **chiuse per motivi sanitari** da ordinanze del Sindaco. · Quali, e se valgano ancora, non si sa. [4][5]
+- **Per chi ci va** · Dal 2010 un'ordinanza del Sindaco **vieta di entrare nelle aree verdi non pavimentate** del quartiere fino alla fine della bonifica. · Se sia stata tolta dopo i certificati, non si sa. [5][25]
 
 ## Come siamo arrivati qui
 - 2005 · Cominciano le pratiche per risanare la terra del quartiere, divisa in zone. [1]
